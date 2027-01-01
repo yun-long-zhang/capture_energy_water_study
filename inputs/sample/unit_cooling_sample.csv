@@ -1,0 +1,5443 @@
+unit_id,cooling
+1,closed_loop
+2,closed_loop
+3,closed_loop
+4,closed_loop
+5,once through
+6,once through
+7,closed_loop
+8,seawater cooling
+9,closed_loop
+10,closed_loop
+11,closed_loop
+12,DAC
+13,closed_loop
+14,closed_loop
+15,DAC
+16,IAC
+17,closed_loop
+18,closed_loop
+19,closed_loop
+20,closed_loop
+21,closed_loop
+22,closed_loop
+23,IAC
+24,closed_loop
+25,IAC
+26,closed_loop
+27,once through
+28,closed_loop
+29,closed_loop
+30,closed_loop
+31,closed_loop
+32,closed_loop
+33,IAC
+34,closed_loop
+35,once through
+36,closed_loop
+37,closed_loop
+38,closed_loop
+39,seawater cooling
+40,IAC
+41,DAC
+42,closed_loop
+43,closed_loop
+44,once through
+45,seawater cooling
+46,closed_loop
+47,closed_loop
+48,seawater cooling
+49,closed_loop
+50,closed_loop
+51,closed_loop
+52,IAC
+53,seawater cooling
+54,once through
+55,closed_loop
+56,closed_loop
+57,closed_loop
+58,closed_loop
+59,closed_loop
+60,closed_loop
+61,closed_loop
+62,closed_loop
+63,closed_loop
+64,DAC
+65,closed_loop
+66,DAC
+67,closed_loop
+68,closed_loop
+69,IAC
+70,closed_loop
+71,closed_loop
+72,closed_loop
+73,closed_loop
+74,IAC
+75,closed_loop
+76,once through
+77,closed_loop
+78,closed_loop
+79,closed_loop
+80,closed_loop
+81,closed_loop
+82,closed_loop
+83,once through
+84,closed_loop
+85,IAC
+86,closed_loop
+87,closed_loop
+88,once through
+89,closed_loop
+90,once through
+91,closed_loop
+92,seawater cooling
+93,closed_loop
+94,closed_loop
+95,once through
+96,IAC
+97,closed_loop
+98,closed_loop
+99,closed_loop
+100,DAC
+101,once through
+102,IAC
+103,closed_loop
+104,DAC
+105,IAC
+106,DAC
+107,closed_loop
+108,closed_loop
+109,closed_loop
+110,seawater cooling
+111,closed_loop
+112,closed_loop
+113,closed_loop
+114,DAC
+115,once through
+116,IAC
+117,closed_loop
+118,closed_loop
+119,closed_loop
+120,closed_loop
+121,closed_loop
+122,closed_loop
+123,seawater cooling
+124,closed_loop
+125,closed_loop
+126,closed_loop
+127,closed_loop
+128,DAC
+129,closed_loop
+130,once through
+131,closed_loop
+132,seawater cooling
+133,closed_loop
+134,seawater cooling
+135,once through
+136,once through
+137,seawater cooling
+138,closed_loop
+139,closed_loop
+140,IAC
+141,closed_loop
+142,closed_loop
+143,once through
+144,closed_loop
+145,closed_loop
+146,closed_loop
+147,closed_loop
+148,closed_loop
+149,DAC
+150,closed_loop
+151,closed_loop
+152,DAC
+153,closed_loop
+154,closed_loop
+155,closed_loop
+156,closed_loop
+157,seawater cooling
+158,closed_loop
+159,closed_loop
+160,IAC
+161,closed_loop
+162,closed_loop
+163,closed_loop
+164,closed_loop
+165,DAC
+166,closed_loop
+167,closed_loop
+168,closed_loop
+169,closed_loop
+170,closed_loop
+171,IAC
+172,closed_loop
+173,closed_loop
+174,seawater cooling
+175,once through
+176,closed_loop
+177,closed_loop
+178,closed_loop
+179,closed_loop
+180,once through
+181,closed_loop
+182,closed_loop
+183,closed_loop
+184,closed_loop
+185,closed_loop
+186,seawater cooling
+187,closed_loop
+188,once through
+189,seawater cooling
+190,once through
+191,closed_loop
+192,closed_loop
+193,once through
+194,once through
+195,once through
+196,closed_loop
+197,closed_loop
+198,closed_loop
+199,closed_loop
+200,seawater cooling
+201,seawater cooling
+202,closed_loop
+203,closed_loop
+204,once through
+205,closed_loop
+206,closed_loop
+207,closed_loop
+208,closed_loop
+209,closed_loop
+210,closed_loop
+211,closed_loop
+212,closed_loop
+213,closed_loop
+214,closed_loop
+215,IAC
+216,DAC
+217,DAC
+218,seawater cooling
+219,closed_loop
+220,once through
+221,closed_loop
+222,closed_loop
+223,DAC
+224,once through
+225,DAC
+226,DAC
+227,once through
+228,DAC
+229,closed_loop
+230,DAC
+231,closed_loop
+232,closed_loop
+233,closed_loop
+234,closed_loop
+235,closed_loop
+236,closed_loop
+237,once through
+238,seawater cooling
+239,once through
+240,closed_loop
+241,closed_loop
+242,closed_loop
+243,closed_loop
+244,closed_loop
+245,closed_loop
+246,once through
+247,closed_loop
+248,closed_loop
+249,IAC
+250,closed_loop
+251,DAC
+252,closed_loop
+253,closed_loop
+254,closed_loop
+255,once through
+256,IAC
+257,closed_loop
+258,closed_loop
+259,closed_loop
+260,once through
+261,closed_loop
+262,closed_loop
+263,closed_loop
+264,closed_loop
+265,closed_loop
+266,IAC
+267,once through
+268,closed_loop
+269,closed_loop
+270,closed_loop
+271,closed_loop
+272,closed_loop
+273,DAC
+274,closed_loop
+275,closed_loop
+276,closed_loop
+277,IAC
+278,IAC
+279,closed_loop
+280,closed_loop
+281,closed_loop
+282,closed_loop
+283,closed_loop
+284,closed_loop
+285,seawater cooling
+286,closed_loop
+287,closed_loop
+288,closed_loop
+289,once through
+290,closed_loop
+291,closed_loop
+292,once through
+293,DAC
+294,IAC
+295,closed_loop
+296,DAC
+297,closed_loop
+298,closed_loop
+299,closed_loop
+300,closed_loop
+301,closed_loop
+302,once through
+303,once through
+304,DAC
+305,closed_loop
+306,closed_loop
+307,closed_loop
+308,DAC
+309,closed_loop
+310,IAC
+311,seawater cooling
+312,once through
+313,closed_loop
+314,closed_loop
+315,closed_loop
+316,DAC
+317,DAC
+318,closed_loop
+319,closed_loop
+320,closed_loop
+321,closed_loop
+322,once through
+323,closed_loop
+324,closed_loop
+325,closed_loop
+326,closed_loop
+327,seawater cooling
+328,seawater cooling
+329,closed_loop
+330,closed_loop
+331,DAC
+332,closed_loop
+333,once through
+334,closed_loop
+335,once through
+336,once through
+337,closed_loop
+338,closed_loop
+339,closed_loop
+340,closed_loop
+341,DAC
+342,closed_loop
+343,closed_loop
+344,closed_loop
+345,closed_loop
+346,once through
+347,closed_loop
+348,closed_loop
+349,closed_loop
+350,DAC
+351,closed_loop
+352,closed_loop
+353,closed_loop
+354,DAC
+355,closed_loop
+356,once through
+357,closed_loop
+358,closed_loop
+359,closed_loop
+360,closed_loop
+361,closed_loop
+362,closed_loop
+363,closed_loop
+364,closed_loop
+365,closed_loop
+366,closed_loop
+367,closed_loop
+368,closed_loop
+369,once through
+370,closed_loop
+371,closed_loop
+372,closed_loop
+373,seawater cooling
+374,DAC
+375,closed_loop
+376,IAC
+377,closed_loop
+378,once through
+379,DAC
+380,once through
+381,closed_loop
+382,DAC
+383,once through
+384,closed_loop
+385,closed_loop
+386,IAC
+387,closed_loop
+388,closed_loop
+389,closed_loop
+390,seawater cooling
+391,closed_loop
+392,closed_loop
+393,once through
+394,once through
+395,once through
+396,closed_loop
+397,closed_loop
+398,closed_loop
+399,once through
+400,seawater cooling
+401,IAC
+402,seawater cooling
+403,once through
+404,DAC
+405,closed_loop
+406,closed_loop
+407,seawater cooling
+408,closed_loop
+409,DAC
+410,closed_loop
+411,closed_loop
+412,closed_loop
+413,closed_loop
+414,closed_loop
+415,once through
+416,closed_loop
+417,closed_loop
+418,closed_loop
+419,DAC
+420,closed_loop
+421,closed_loop
+422,seawater cooling
+423,closed_loop
+424,closed_loop
+425,seawater cooling
+426,closed_loop
+427,DAC
+428,closed_loop
+429,closed_loop
+430,closed_loop
+431,once through
+432,closed_loop
+433,closed_loop
+434,closed_loop
+435,closed_loop
+436,once through
+437,closed_loop
+438,DAC
+439,seawater cooling
+440,DAC
+441,closed_loop
+442,once through
+443,DAC
+444,closed_loop
+445,once through
+446,closed_loop
+447,closed_loop
+448,closed_loop
+449,closed_loop
+450,once through
+451,seawater cooling
+452,closed_loop
+453,closed_loop
+454,closed_loop
+455,once through
+456,closed_loop
+457,closed_loop
+458,seawater cooling
+459,closed_loop
+460,closed_loop
+461,closed_loop
+462,closed_loop
+463,closed_loop
+464,once through
+465,once through
+466,DAC
+467,closed_loop
+468,DAC
+469,closed_loop
+470,closed_loop
+471,once through
+472,DAC
+473,closed_loop
+474,closed_loop
+475,seawater cooling
+476,IAC
+477,once through
+478,closed_loop
+479,closed_loop
+480,IAC
+481,closed_loop
+482,DAC
+483,closed_loop
+484,once through
+485,closed_loop
+486,once through
+487,closed_loop
+488,DAC
+489,once through
+490,closed_loop
+491,closed_loop
+492,closed_loop
+493,closed_loop
+494,seawater cooling
+495,once through
+496,closed_loop
+497,DAC
+498,closed_loop
+499,seawater cooling
+500,closed_loop
+501,closed_loop
+502,closed_loop
+503,DAC
+504,once through
+505,DAC
+506,once through
+507,DAC
+508,closed_loop
+509,seawater cooling
+510,closed_loop
+511,DAC
+512,DAC
+513,closed_loop
+514,seawater cooling
+515,closed_loop
+516,closed_loop
+517,closed_loop
+518,closed_loop
+519,closed_loop
+520,closed_loop
+521,once through
+522,closed_loop
+523,once through
+524,once through
+525,seawater cooling
+526,seawater cooling
+527,closed_loop
+528,seawater cooling
+529,IAC
+530,DAC
+531,closed_loop
+532,IAC
+533,seawater cooling
+534,closed_loop
+535,closed_loop
+536,closed_loop
+537,once through
+538,once through
+539,seawater cooling
+540,IAC
+541,seawater cooling
+542,closed_loop
+543,closed_loop
+544,closed_loop
+545,closed_loop
+546,seawater cooling
+547,closed_loop
+548,closed_loop
+549,closed_loop
+550,closed_loop
+551,once through
+552,once through
+553,DAC
+554,closed_loop
+555,closed_loop
+556,closed_loop
+557,seawater cooling
+558,closed_loop
+559,once through
+560,closed_loop
+561,closed_loop
+562,closed_loop
+563,once through
+564,DAC
+565,once through
+566,closed_loop
+567,once through
+568,DAC
+569,closed_loop
+570,closed_loop
+571,closed_loop
+572,DAC
+573,closed_loop
+574,once through
+575,closed_loop
+576,closed_loop
+577,DAC
+578,DAC
+579,closed_loop
+580,once through
+581,once through
+582,closed_loop
+583,closed_loop
+584,closed_loop
+585,IAC
+586,IAC
+587,closed_loop
+588,closed_loop
+589,closed_loop
+590,DAC
+591,closed_loop
+592,DAC
+593,closed_loop
+594,IAC
+595,closed_loop
+596,closed_loop
+597,closed_loop
+598,once through
+599,closed_loop
+600,DAC
+601,once through
+602,DAC
+603,closed_loop
+604,closed_loop
+605,closed_loop
+606,closed_loop
+607,closed_loop
+608,closed_loop
+609,once through
+610,closed_loop
+611,closed_loop
+612,closed_loop
+613,closed_loop
+614,closed_loop
+615,closed_loop
+616,closed_loop
+617,closed_loop
+618,closed_loop
+619,seawater cooling
+620,seawater cooling
+621,seawater cooling
+622,closed_loop
+623,closed_loop
+624,closed_loop
+625,closed_loop
+626,closed_loop
+627,closed_loop
+628,once through
+629,closed_loop
+630,closed_loop
+631,closed_loop
+632,seawater cooling
+633,closed_loop
+634,closed_loop
+635,once through
+636,closed_loop
+637,IAC
+638,DAC
+639,once through
+640,closed_loop
+641,closed_loop
+642,closed_loop
+643,once through
+644,once through
+645,DAC
+646,closed_loop
+647,seawater cooling
+648,seawater cooling
+649,closed_loop
+650,closed_loop
+651,closed_loop
+652,closed_loop
+653,once through
+654,seawater cooling
+655,IAC
+656,once through
+657,closed_loop
+658,IAC
+659,closed_loop
+660,IAC
+661,closed_loop
+662,closed_loop
+663,once through
+664,closed_loop
+665,seawater cooling
+666,seawater cooling
+667,seawater cooling
+668,closed_loop
+669,once through
+670,closed_loop
+671,closed_loop
+672,closed_loop
+673,closed_loop
+674,closed_loop
+675,closed_loop
+676,DAC
+677,closed_loop
+678,closed_loop
+679,closed_loop
+680,closed_loop
+681,seawater cooling
+682,closed_loop
+683,closed_loop
+684,closed_loop
+685,closed_loop
+686,closed_loop
+687,closed_loop
+688,closed_loop
+689,closed_loop
+690,closed_loop
+691,seawater cooling
+692,DAC
+693,closed_loop
+694,closed_loop
+695,DAC
+696,closed_loop
+697,closed_loop
+698,closed_loop
+699,seawater cooling
+700,closed_loop
+701,closed_loop
+702,closed_loop
+703,IAC
+704,closed_loop
+705,once through
+706,once through
+707,DAC
+708,closed_loop
+709,closed_loop
+710,DAC
+711,closed_loop
+712,DAC
+713,closed_loop
+714,closed_loop
+715,closed_loop
+716,closed_loop
+717,closed_loop
+718,closed_loop
+719,DAC
+720,closed_loop
+721,closed_loop
+722,once through
+723,closed_loop
+724,closed_loop
+725,closed_loop
+726,closed_loop
+727,once through
+728,closed_loop
+729,closed_loop
+730,DAC
+731,IAC
+732,once through
+733,closed_loop
+734,closed_loop
+735,once through
+736,DAC
+737,once through
+738,closed_loop
+739,closed_loop
+740,closed_loop
+741,closed_loop
+742,once through
+743,closed_loop
+744,closed_loop
+745,closed_loop
+746,closed_loop
+747,DAC
+748,closed_loop
+749,closed_loop
+750,closed_loop
+751,closed_loop
+752,closed_loop
+753,closed_loop
+754,closed_loop
+755,seawater cooling
+756,closed_loop
+757,DAC
+758,closed_loop
+759,closed_loop
+760,closed_loop
+761,IAC
+762,seawater cooling
+763,closed_loop
+764,closed_loop
+765,closed_loop
+766,seawater cooling
+767,closed_loop
+768,closed_loop
+769,closed_loop
+770,closed_loop
+771,closed_loop
+772,IAC
+773,seawater cooling
+774,closed_loop
+775,closed_loop
+776,seawater cooling
+777,closed_loop
+778,closed_loop
+779,closed_loop
+780,closed_loop
+781,seawater cooling
+782,closed_loop
+783,closed_loop
+784,closed_loop
+785,closed_loop
+786,closed_loop
+787,seawater cooling
+788,closed_loop
+789,closed_loop
+790,closed_loop
+791,once through
+792,IAC
+793,once through
+794,seawater cooling
+795,DAC
+796,closed_loop
+797,closed_loop
+798,IAC
+799,closed_loop
+800,closed_loop
+801,once through
+802,closed_loop
+803,seawater cooling
+804,seawater cooling
+805,closed_loop
+806,IAC
+807,DAC
+808,closed_loop
+809,closed_loop
+810,IAC
+811,closed_loop
+812,closed_loop
+813,closed_loop
+814,closed_loop
+815,DAC
+816,closed_loop
+817,closed_loop
+818,closed_loop
+819,once through
+820,closed_loop
+821,seawater cooling
+822,DAC
+823,closed_loop
+824,closed_loop
+825,closed_loop
+826,closed_loop
+827,once through
+828,once through
+829,closed_loop
+830,closed_loop
+831,seawater cooling
+832,closed_loop
+833,seawater cooling
+834,seawater cooling
+835,seawater cooling
+836,closed_loop
+837,closed_loop
+838,closed_loop
+839,IAC
+840,once through
+841,closed_loop
+842,closed_loop
+843,seawater cooling
+844,once through
+845,closed_loop
+846,closed_loop
+847,closed_loop
+848,closed_loop
+849,IAC
+850,closed_loop
+851,closed_loop
+852,seawater cooling
+853,closed_loop
+854,closed_loop
+855,closed_loop
+856,DAC
+857,closed_loop
+858,IAC
+859,closed_loop
+860,IAC
+861,closed_loop
+862,closed_loop
+863,closed_loop
+864,closed_loop
+865,closed_loop
+866,seawater cooling
+867,DAC
+868,closed_loop
+869,seawater cooling
+870,closed_loop
+871,closed_loop
+872,closed_loop
+873,closed_loop
+874,closed_loop
+875,closed_loop
+876,closed_loop
+877,seawater cooling
+878,closed_loop
+879,DAC
+880,closed_loop
+881,closed_loop
+882,closed_loop
+883,DAC
+884,closed_loop
+885,closed_loop
+886,DAC
+887,closed_loop
+888,closed_loop
+889,once through
+890,closed_loop
+891,IAC
+892,closed_loop
+893,closed_loop
+894,closed_loop
+895,seawater cooling
+896,closed_loop
+897,seawater cooling
+898,closed_loop
+899,closed_loop
+900,DAC
+901,closed_loop
+902,closed_loop
+903,closed_loop
+904,closed_loop
+905,closed_loop
+906,once through
+907,seawater cooling
+908,closed_loop
+909,once through
+910,closed_loop
+911,closed_loop
+912,IAC
+913,closed_loop
+914,IAC
+915,DAC
+916,closed_loop
+917,seawater cooling
+918,closed_loop
+919,once through
+920,once through
+921,closed_loop
+922,closed_loop
+923,closed_loop
+924,DAC
+925,closed_loop
+926,closed_loop
+927,closed_loop
+928,closed_loop
+929,closed_loop
+930,closed_loop
+931,closed_loop
+932,closed_loop
+933,DAC
+934,DAC
+935,DAC
+936,IAC
+937,closed_loop
+938,DAC
+939,closed_loop
+940,DAC
+941,closed_loop
+942,closed_loop
+943,closed_loop
+944,once through
+945,closed_loop
+946,DAC
+947,closed_loop
+948,closed_loop
+949,closed_loop
+950,closed_loop
+951,once through
+952,once through
+953,closed_loop
+954,DAC
+955,DAC
+956,closed_loop
+957,closed_loop
+958,IAC
+959,closed_loop
+960,DAC
+961,closed_loop
+962,closed_loop
+963,seawater cooling
+964,DAC
+965,closed_loop
+966,once through
+967,closed_loop
+968,closed_loop
+969,IAC
+970,closed_loop
+971,closed_loop
+972,once through
+973,once through
+974,closed_loop
+975,closed_loop
+976,closed_loop
+977,closed_loop
+978,closed_loop
+979,closed_loop
+980,closed_loop
+981,closed_loop
+982,closed_loop
+983,closed_loop
+984,closed_loop
+985,closed_loop
+986,closed_loop
+987,closed_loop
+988,DAC
+989,closed_loop
+990,once through
+991,closed_loop
+992,closed_loop
+993,once through
+994,closed_loop
+995,closed_loop
+996,seawater cooling
+997,closed_loop
+998,once through
+999,closed_loop
+1000,closed_loop
+1001,closed_loop
+1002,closed_loop
+1003,closed_loop
+1004,closed_loop
+1005,closed_loop
+1006,DAC
+1007,closed_loop
+1008,closed_loop
+1009,closed_loop
+1010,once through
+1011,closed_loop
+1012,once through
+1013,closed_loop
+1014,closed_loop
+1015,DAC
+1016,once through
+1017,IAC
+1018,once through
+1019,closed_loop
+1020,closed_loop
+1021,closed_loop
+1022,once through
+1023,DAC
+1024,DAC
+1025,seawater cooling
+1026,closed_loop
+1027,DAC
+1028,closed_loop
+1029,closed_loop
+1030,closed_loop
+1031,closed_loop
+1032,closed_loop
+1033,closed_loop
+1034,closed_loop
+1035,closed_loop
+1036,once through
+1037,closed_loop
+1038,IAC
+1039,closed_loop
+1040,closed_loop
+1041,once through
+1042,once through
+1043,DAC
+1044,once through
+1045,closed_loop
+1046,closed_loop
+1047,closed_loop
+1048,DAC
+1049,once through
+1050,closed_loop
+1051,DAC
+1052,closed_loop
+1053,once through
+1054,closed_loop
+1055,closed_loop
+1056,closed_loop
+1057,once through
+1058,seawater cooling
+1059,closed_loop
+1060,closed_loop
+1061,closed_loop
+1062,DAC
+1063,closed_loop
+1064,closed_loop
+1065,closed_loop
+1066,closed_loop
+1067,once through
+1068,seawater cooling
+1069,once through
+1070,closed_loop
+1071,closed_loop
+1072,closed_loop
+1073,once through
+1074,closed_loop
+1075,closed_loop
+1076,closed_loop
+1077,closed_loop
+1078,seawater cooling
+1079,DAC
+1080,closed_loop
+1081,closed_loop
+1082,DAC
+1083,closed_loop
+1084,closed_loop
+1085,closed_loop
+1086,DAC
+1087,once through
+1088,DAC
+1089,closed_loop
+1090,closed_loop
+1091,DAC
+1092,closed_loop
+1093,closed_loop
+1094,closed_loop
+1095,IAC
+1096,closed_loop
+1097,once through
+1098,closed_loop
+1099,once through
+1100,once through
+1101,closed_loop
+1102,seawater cooling
+1103,once through
+1104,once through
+1105,closed_loop
+1106,once through
+1107,closed_loop
+1108,closed_loop
+1109,closed_loop
+1110,IAC
+1111,DAC
+1112,once through
+1113,closed_loop
+1114,closed_loop
+1115,DAC
+1116,closed_loop
+1117,closed_loop
+1118,closed_loop
+1119,DAC
+1120,once through
+1121,closed_loop
+1122,closed_loop
+1123,DAC
+1124,closed_loop
+1125,closed_loop
+1126,closed_loop
+1127,IAC
+1128,closed_loop
+1129,closed_loop
+1130,closed_loop
+1131,closed_loop
+1132,closed_loop
+1133,closed_loop
+1134,seawater cooling
+1135,closed_loop
+1136,closed_loop
+1137,once through
+1138,closed_loop
+1139,DAC
+1140,closed_loop
+1141,once through
+1142,closed_loop
+1143,closed_loop
+1144,closed_loop
+1145,IAC
+1146,IAC
+1147,closed_loop
+1148,DAC
+1149,closed_loop
+1150,closed_loop
+1151,closed_loop
+1152,closed_loop
+1153,closed_loop
+1154,closed_loop
+1155,DAC
+1156,closed_loop
+1157,closed_loop
+1158,closed_loop
+1159,closed_loop
+1160,closed_loop
+1161,closed_loop
+1162,closed_loop
+1163,DAC
+1164,closed_loop
+1165,closed_loop
+1166,closed_loop
+1167,closed_loop
+1168,closed_loop
+1169,closed_loop
+1170,closed_loop
+1171,DAC
+1172,closed_loop
+1173,closed_loop
+1174,closed_loop
+1175,closed_loop
+1176,closed_loop
+1177,closed_loop
+1178,closed_loop
+1179,IAC
+1180,closed_loop
+1181,closed_loop
+1182,once through
+1183,closed_loop
+1184,once through
+1185,closed_loop
+1186,closed_loop
+1187,closed_loop
+1188,closed_loop
+1189,IAC
+1190,seawater cooling
+1191,once through
+1192,IAC
+1193,closed_loop
+1194,closed_loop
+1195,closed_loop
+1196,closed_loop
+1197,once through
+1198,closed_loop
+1199,seawater cooling
+1200,DAC
+1201,closed_loop
+1202,DAC
+1203,closed_loop
+1204,closed_loop
+1205,once through
+1206,closed_loop
+1207,closed_loop
+1208,closed_loop
+1209,DAC
+1210,closed_loop
+1211,closed_loop
+1212,closed_loop
+1213,closed_loop
+1214,seawater cooling
+1215,seawater cooling
+1216,seawater cooling
+1217,once through
+1218,closed_loop
+1219,closed_loop
+1220,closed_loop
+1221,DAC
+1222,closed_loop
+1223,once through
+1224,closed_loop
+1225,closed_loop
+1226,closed_loop
+1227,closed_loop
+1228,closed_loop
+1229,once through
+1230,closed_loop
+1231,closed_loop
+1232,closed_loop
+1233,seawater cooling
+1234,closed_loop
+1235,seawater cooling
+1236,once through
+1237,once through
+1238,closed_loop
+1239,closed_loop
+1240,DAC
+1241,closed_loop
+1242,DAC
+1243,closed_loop
+1244,closed_loop
+1245,closed_loop
+1246,closed_loop
+1247,DAC
+1248,closed_loop
+1249,closed_loop
+1250,once through
+1251,closed_loop
+1252,DAC
+1253,DAC
+1254,closed_loop
+1255,closed_loop
+1256,closed_loop
+1257,closed_loop
+1258,closed_loop
+1259,once through
+1260,DAC
+1261,closed_loop
+1262,seawater cooling
+1263,seawater cooling
+1264,DAC
+1265,DAC
+1266,closed_loop
+1267,once through
+1268,closed_loop
+1269,closed_loop
+1270,closed_loop
+1271,once through
+1272,DAC
+1273,closed_loop
+1274,closed_loop
+1275,IAC
+1276,closed_loop
+1277,DAC
+1278,closed_loop
+1279,closed_loop
+1280,seawater cooling
+1281,seawater cooling
+1282,seawater cooling
+1283,seawater cooling
+1284,closed_loop
+1285,once through
+1286,DAC
+1287,seawater cooling
+1288,IAC
+1289,closed_loop
+1290,IAC
+1291,closed_loop
+1292,DAC
+1293,closed_loop
+1294,closed_loop
+1295,closed_loop
+1296,closed_loop
+1297,IAC
+1298,closed_loop
+1299,once through
+1300,DAC
+1301,closed_loop
+1302,DAC
+1303,closed_loop
+1304,closed_loop
+1305,DAC
+1306,closed_loop
+1307,closed_loop
+1308,closed_loop
+1309,DAC
+1310,closed_loop
+1311,closed_loop
+1312,DAC
+1313,closed_loop
+1314,seawater cooling
+1315,closed_loop
+1316,closed_loop
+1317,closed_loop
+1318,closed_loop
+1319,IAC
+1320,closed_loop
+1321,closed_loop
+1322,closed_loop
+1323,closed_loop
+1324,closed_loop
+1325,closed_loop
+1326,closed_loop
+1327,DAC
+1328,closed_loop
+1329,once through
+1330,DAC
+1331,closed_loop
+1332,closed_loop
+1333,closed_loop
+1334,seawater cooling
+1335,DAC
+1336,DAC
+1337,closed_loop
+1338,DAC
+1339,closed_loop
+1340,closed_loop
+1341,closed_loop
+1342,closed_loop
+1343,once through
+1344,once through
+1345,closed_loop
+1346,DAC
+1347,once through
+1348,once through
+1349,closed_loop
+1350,closed_loop
+1351,closed_loop
+1352,closed_loop
+1353,closed_loop
+1354,closed_loop
+1355,seawater cooling
+1356,DAC
+1357,DAC
+1358,DAC
+1359,closed_loop
+1360,closed_loop
+1361,closed_loop
+1362,once through
+1363,DAC
+1364,seawater cooling
+1365,closed_loop
+1366,DAC
+1367,closed_loop
+1368,closed_loop
+1369,closed_loop
+1370,closed_loop
+1371,closed_loop
+1372,DAC
+1373,closed_loop
+1374,IAC
+1375,closed_loop
+1376,closed_loop
+1377,closed_loop
+1378,DAC
+1379,closed_loop
+1380,closed_loop
+1381,IAC
+1382,closed_loop
+1383,closed_loop
+1384,DAC
+1385,closed_loop
+1386,IAC
+1387,closed_loop
+1388,closed_loop
+1389,once through
+1390,closed_loop
+1391,DAC
+1392,closed_loop
+1393,closed_loop
+1394,closed_loop
+1395,once through
+1396,closed_loop
+1397,seawater cooling
+1398,closed_loop
+1399,closed_loop
+1400,seawater cooling
+1401,closed_loop
+1402,DAC
+1403,closed_loop
+1404,closed_loop
+1405,once through
+1406,closed_loop
+1407,seawater cooling
+1408,closed_loop
+1409,seawater cooling
+1410,closed_loop
+1411,closed_loop
+1412,once through
+1413,closed_loop
+1414,closed_loop
+1415,closed_loop
+1416,closed_loop
+1417,seawater cooling
+1418,IAC
+1419,closed_loop
+1420,seawater cooling
+1421,once through
+1422,closed_loop
+1423,closed_loop
+1424,closed_loop
+1425,once through
+1426,closed_loop
+1427,closed_loop
+1428,closed_loop
+1429,closed_loop
+1430,closed_loop
+1431,DAC
+1432,DAC
+1433,closed_loop
+1434,once through
+1435,once through
+1436,seawater cooling
+1437,closed_loop
+1438,closed_loop
+1439,closed_loop
+1440,closed_loop
+1441,closed_loop
+1442,closed_loop
+1443,closed_loop
+1444,DAC
+1445,DAC
+1446,closed_loop
+1447,closed_loop
+1448,closed_loop
+1449,seawater cooling
+1450,closed_loop
+1451,closed_loop
+1452,once through
+1453,closed_loop
+1454,closed_loop
+1455,closed_loop
+1456,closed_loop
+1457,closed_loop
+1458,seawater cooling
+1459,seawater cooling
+1460,once through
+1461,closed_loop
+1462,seawater cooling
+1463,closed_loop
+1464,closed_loop
+1465,closed_loop
+1466,closed_loop
+1467,DAC
+1468,closed_loop
+1469,closed_loop
+1470,closed_loop
+1471,closed_loop
+1472,DAC
+1473,closed_loop
+1474,once through
+1475,closed_loop
+1476,closed_loop
+1477,DAC
+1478,closed_loop
+1479,DAC
+1480,closed_loop
+1481,IAC
+1482,closed_loop
+1483,closed_loop
+1484,seawater cooling
+1485,closed_loop
+1486,closed_loop
+1487,DAC
+1488,closed_loop
+1489,closed_loop
+1490,closed_loop
+1491,once through
+1492,once through
+1493,DAC
+1494,closed_loop
+1495,closed_loop
+1496,closed_loop
+1497,once through
+1498,DAC
+1499,IAC
+1500,closed_loop
+1501,once through
+1502,closed_loop
+1503,closed_loop
+1504,DAC
+1505,DAC
+1506,DAC
+1507,closed_loop
+1508,seawater cooling
+1509,IAC
+1510,once through
+1511,seawater cooling
+1512,once through
+1513,IAC
+1514,once through
+1515,once through
+1516,closed_loop
+1517,closed_loop
+1518,closed_loop
+1519,once through
+1520,once through
+1521,once through
+1522,closed_loop
+1523,closed_loop
+1524,closed_loop
+1525,closed_loop
+1526,closed_loop
+1527,closed_loop
+1528,closed_loop
+1529,closed_loop
+1530,closed_loop
+1531,seawater cooling
+1532,closed_loop
+1533,closed_loop
+1534,closed_loop
+1535,DAC
+1536,closed_loop
+1537,closed_loop
+1538,closed_loop
+1539,IAC
+1540,once through
+1541,closed_loop
+1542,closed_loop
+1543,closed_loop
+1544,seawater cooling
+1545,seawater cooling
+1546,closed_loop
+1547,closed_loop
+1548,closed_loop
+1549,seawater cooling
+1550,closed_loop
+1551,closed_loop
+1552,closed_loop
+1553,DAC
+1554,seawater cooling
+1555,closed_loop
+1556,DAC
+1557,once through
+1558,seawater cooling
+1559,closed_loop
+1560,closed_loop
+1561,closed_loop
+1562,closed_loop
+1563,once through
+1564,once through
+1565,closed_loop
+1566,once through
+1567,once through
+1568,IAC
+1569,closed_loop
+1570,closed_loop
+1571,once through
+1572,closed_loop
+1573,closed_loop
+1574,once through
+1575,once through
+1576,closed_loop
+1577,closed_loop
+1578,closed_loop
+1579,once through
+1580,closed_loop
+1581,closed_loop
+1582,closed_loop
+1583,DAC
+1584,seawater cooling
+1585,closed_loop
+1586,once through
+1587,DAC
+1588,closed_loop
+1589,DAC
+1590,closed_loop
+1591,IAC
+1592,seawater cooling
+1593,once through
+1594,closed_loop
+1595,closed_loop
+1596,IAC
+1597,closed_loop
+1598,once through
+1599,DAC
+1600,once through
+1601,DAC
+1602,closed_loop
+1603,DAC
+1604,closed_loop
+1605,IAC
+1606,IAC
+1607,closed_loop
+1608,closed_loop
+1609,once through
+1610,closed_loop
+1611,closed_loop
+1612,closed_loop
+1613,closed_loop
+1614,once through
+1615,closed_loop
+1616,closed_loop
+1617,closed_loop
+1618,closed_loop
+1619,closed_loop
+1620,IAC
+1621,closed_loop
+1622,once through
+1623,closed_loop
+1624,seawater cooling
+1625,closed_loop
+1626,DAC
+1627,closed_loop
+1628,closed_loop
+1629,closed_loop
+1630,DAC
+1631,closed_loop
+1632,DAC
+1633,closed_loop
+1634,closed_loop
+1635,closed_loop
+1636,closed_loop
+1637,once through
+1638,closed_loop
+1639,DAC
+1640,closed_loop
+1641,closed_loop
+1642,closed_loop
+1643,closed_loop
+1644,closed_loop
+1645,closed_loop
+1646,DAC
+1647,DAC
+1648,seawater cooling
+1649,IAC
+1650,closed_loop
+1651,closed_loop
+1652,closed_loop
+1653,closed_loop
+1654,closed_loop
+1655,closed_loop
+1656,seawater cooling
+1657,once through
+1658,closed_loop
+1659,closed_loop
+1660,closed_loop
+1661,once through
+1662,seawater cooling
+1663,closed_loop
+1664,closed_loop
+1665,IAC
+1666,closed_loop
+1667,closed_loop
+1668,closed_loop
+1669,closed_loop
+1670,closed_loop
+1671,closed_loop
+1672,closed_loop
+1673,closed_loop
+1674,IAC
+1675,closed_loop
+1676,closed_loop
+1677,closed_loop
+1678,closed_loop
+1679,DAC
+1680,closed_loop
+1681,closed_loop
+1682,once through
+1683,closed_loop
+1684,DAC
+1685,closed_loop
+1686,closed_loop
+1687,closed_loop
+1688,seawater cooling
+1689,closed_loop
+1690,closed_loop
+1691,closed_loop
+1692,closed_loop
+1693,closed_loop
+1694,closed_loop
+1695,closed_loop
+1696,closed_loop
+1697,closed_loop
+1698,once through
+1699,closed_loop
+1700,closed_loop
+1701,once through
+1702,once through
+1703,DAC
+1704,closed_loop
+1705,closed_loop
+1706,seawater cooling
+1707,once through
+1708,seawater cooling
+1709,closed_loop
+1710,DAC
+1711,IAC
+1712,IAC
+1713,DAC
+1714,once through
+1715,closed_loop
+1716,closed_loop
+1717,closed_loop
+1718,closed_loop
+1719,DAC
+1720,once through
+1721,closed_loop
+1722,DAC
+1723,once through
+1724,closed_loop
+1725,closed_loop
+1726,closed_loop
+1727,closed_loop
+1728,DAC
+1729,closed_loop
+1730,closed_loop
+1731,once through
+1732,closed_loop
+1733,closed_loop
+1734,DAC
+1735,closed_loop
+1736,DAC
+1737,DAC
+1738,once through
+1739,closed_loop
+1740,once through
+1741,closed_loop
+1742,closed_loop
+1743,once through
+1744,closed_loop
+1745,DAC
+1746,once through
+1747,closed_loop
+1748,DAC
+1749,closed_loop
+1750,DAC
+1751,closed_loop
+1752,IAC
+1753,closed_loop
+1754,DAC
+1755,closed_loop
+1756,once through
+1757,closed_loop
+1758,closed_loop
+1759,closed_loop
+1760,seawater cooling
+1761,DAC
+1762,closed_loop
+1763,closed_loop
+1764,once through
+1765,seawater cooling
+1766,closed_loop
+1767,once through
+1768,once through
+1769,closed_loop
+1770,closed_loop
+1771,once through
+1772,DAC
+1773,closed_loop
+1774,DAC
+1775,IAC
+1776,once through
+1777,once through
+1778,IAC
+1779,once through
+1780,closed_loop
+1781,closed_loop
+1782,closed_loop
+1783,closed_loop
+1784,DAC
+1785,closed_loop
+1786,closed_loop
+1787,closed_loop
+1788,once through
+1789,seawater cooling
+1790,seawater cooling
+1791,closed_loop
+1792,closed_loop
+1793,IAC
+1794,closed_loop
+1795,closed_loop
+1796,closed_loop
+1797,closed_loop
+1798,closed_loop
+1799,closed_loop
+1800,DAC
+1801,closed_loop
+1802,closed_loop
+1803,closed_loop
+1804,closed_loop
+1805,DAC
+1806,closed_loop
+1807,DAC
+1808,closed_loop
+1809,closed_loop
+1810,closed_loop
+1811,closed_loop
+1812,closed_loop
+1813,closed_loop
+1814,closed_loop
+1815,seawater cooling
+1816,seawater cooling
+1817,DAC
+1818,DAC
+1819,closed_loop
+1820,once through
+1821,closed_loop
+1822,closed_loop
+1823,closed_loop
+1824,closed_loop
+1825,seawater cooling
+1826,closed_loop
+1827,closed_loop
+1828,closed_loop
+1829,closed_loop
+1830,closed_loop
+1831,DAC
+1832,closed_loop
+1833,once through
+1834,once through
+1835,closed_loop
+1836,seawater cooling
+1837,closed_loop
+1838,once through
+1839,DAC
+1840,closed_loop
+1841,closed_loop
+1842,closed_loop
+1843,DAC
+1844,closed_loop
+1845,closed_loop
+1846,closed_loop
+1847,closed_loop
+1848,closed_loop
+1849,DAC
+1850,closed_loop
+1851,closed_loop
+1852,DAC
+1853,once through
+1854,closed_loop
+1855,IAC
+1856,closed_loop
+1857,DAC
+1858,closed_loop
+1859,closed_loop
+1860,seawater cooling
+1861,DAC
+1862,closed_loop
+1863,seawater cooling
+1864,DAC
+1865,closed_loop
+1866,IAC
+1867,once through
+1868,IAC
+1869,seawater cooling
+1870,once through
+1871,closed_loop
+1872,closed_loop
+1873,seawater cooling
+1874,once through
+1875,closed_loop
+1876,DAC
+1877,closed_loop
+1878,once through
+1879,closed_loop
+1880,closed_loop
+1881,closed_loop
+1882,DAC
+1883,closed_loop
+1884,DAC
+1885,DAC
+1886,closed_loop
+1887,closed_loop
+1888,closed_loop
+1889,DAC
+1890,closed_loop
+1891,closed_loop
+1892,closed_loop
+1893,closed_loop
+1894,closed_loop
+1895,closed_loop
+1896,closed_loop
+1897,closed_loop
+1898,once through
+1899,IAC
+1900,closed_loop
+1901,closed_loop
+1902,closed_loop
+1903,closed_loop
+1904,closed_loop
+1905,closed_loop
+1906,closed_loop
+1907,closed_loop
+1908,DAC
+1909,seawater cooling
+1910,once through
+1911,IAC
+1912,closed_loop
+1913,DAC
+1914,closed_loop
+1915,DAC
+1916,DAC
+1917,IAC
+1918,closed_loop
+1919,closed_loop
+1920,closed_loop
+1921,IAC
+1922,closed_loop
+1923,closed_loop
+1924,IAC
+1925,closed_loop
+1926,closed_loop
+1927,closed_loop
+1928,once through
+1929,closed_loop
+1930,IAC
+1931,closed_loop
+1932,closed_loop
+1933,closed_loop
+1934,closed_loop
+1935,closed_loop
+1936,closed_loop
+1937,closed_loop
+1938,DAC
+1939,once through
+1940,closed_loop
+1941,closed_loop
+1942,closed_loop
+1943,closed_loop
+1944,once through
+1945,IAC
+1946,closed_loop
+1947,closed_loop
+1948,closed_loop
+1949,IAC
+1950,once through
+1951,DAC
+1952,once through
+1953,seawater cooling
+1954,once through
+1955,DAC
+1956,closed_loop
+1957,closed_loop
+1958,closed_loop
+1959,once through
+1960,closed_loop
+1961,seawater cooling
+1962,closed_loop
+1963,closed_loop
+1964,once through
+1965,closed_loop
+1966,closed_loop
+1967,closed_loop
+1968,closed_loop
+1969,closed_loop
+1970,closed_loop
+1971,closed_loop
+1972,DAC
+1973,closed_loop
+1974,closed_loop
+1975,closed_loop
+1976,closed_loop
+1977,closed_loop
+1978,closed_loop
+1979,closed_loop
+1980,closed_loop
+1981,closed_loop
+1982,closed_loop
+1983,closed_loop
+1984,DAC
+1985,DAC
+1986,once through
+1987,DAC
+1988,closed_loop
+1989,DAC
+1990,once through
+1991,closed_loop
+1992,closed_loop
+1993,closed_loop
+1994,closed_loop
+1995,closed_loop
+1996,closed_loop
+1997,once through
+1998,closed_loop
+1999,DAC
+2000,DAC
+2001,closed_loop
+2002,closed_loop
+2003,closed_loop
+2004,closed_loop
+2005,once through
+2006,closed_loop
+2007,once through
+2008,seawater cooling
+2009,closed_loop
+2010,once through
+2011,closed_loop
+2012,closed_loop
+2013,once through
+2014,seawater cooling
+2015,closed_loop
+2016,closed_loop
+2017,closed_loop
+2018,DAC
+2019,closed_loop
+2020,closed_loop
+2021,IAC
+2022,closed_loop
+2023,closed_loop
+2024,seawater cooling
+2025,closed_loop
+2026,closed_loop
+2027,closed_loop
+2028,once through
+2029,closed_loop
+2030,closed_loop
+2031,seawater cooling
+2032,once through
+2033,closed_loop
+2034,once through
+2035,closed_loop
+2036,once through
+2037,closed_loop
+2038,closed_loop
+2039,closed_loop
+2040,closed_loop
+2041,closed_loop
+2042,closed_loop
+2043,closed_loop
+2044,closed_loop
+2045,DAC
+2046,closed_loop
+2047,closed_loop
+2048,once through
+2049,seawater cooling
+2050,DAC
+2051,once through
+2052,closed_loop
+2053,once through
+2054,closed_loop
+2055,closed_loop
+2056,closed_loop
+2057,closed_loop
+2058,closed_loop
+2059,closed_loop
+2060,seawater cooling
+2061,closed_loop
+2062,closed_loop
+2063,DAC
+2064,DAC
+2065,closed_loop
+2066,closed_loop
+2067,DAC
+2068,closed_loop
+2069,closed_loop
+2070,closed_loop
+2071,closed_loop
+2072,closed_loop
+2073,once through
+2074,closed_loop
+2075,closed_loop
+2076,seawater cooling
+2077,seawater cooling
+2078,DAC
+2079,once through
+2080,DAC
+2081,IAC
+2082,closed_loop
+2083,closed_loop
+2084,once through
+2085,once through
+2086,closed_loop
+2087,closed_loop
+2088,once through
+2089,once through
+2090,DAC
+2091,closed_loop
+2092,closed_loop
+2093,DAC
+2094,closed_loop
+2095,closed_loop
+2096,closed_loop
+2097,closed_loop
+2098,closed_loop
+2099,closed_loop
+2100,IAC
+2101,closed_loop
+2102,once through
+2103,once through
+2104,closed_loop
+2105,closed_loop
+2106,closed_loop
+2107,closed_loop
+2108,closed_loop
+2109,once through
+2110,DAC
+2111,closed_loop
+2112,once through
+2113,closed_loop
+2114,closed_loop
+2115,closed_loop
+2116,closed_loop
+2117,seawater cooling
+2118,closed_loop
+2119,closed_loop
+2120,once through
+2121,closed_loop
+2122,closed_loop
+2123,DAC
+2124,closed_loop
+2125,seawater cooling
+2126,closed_loop
+2127,closed_loop
+2128,once through
+2129,closed_loop
+2130,closed_loop
+2131,closed_loop
+2132,IAC
+2133,closed_loop
+2134,DAC
+2135,closed_loop
+2136,once through
+2137,DAC
+2138,once through
+2139,closed_loop
+2140,closed_loop
+2141,closed_loop
+2142,closed_loop
+2143,DAC
+2144,DAC
+2145,closed_loop
+2146,closed_loop
+2147,closed_loop
+2148,once through
+2149,once through
+2150,once through
+2151,closed_loop
+2152,closed_loop
+2153,DAC
+2154,DAC
+2155,once through
+2156,closed_loop
+2157,closed_loop
+2158,closed_loop
+2159,DAC
+2160,closed_loop
+2161,closed_loop
+2162,closed_loop
+2163,DAC
+2164,closed_loop
+2165,IAC
+2166,IAC
+2167,once through
+2168,closed_loop
+2169,closed_loop
+2170,closed_loop
+2171,DAC
+2172,closed_loop
+2173,DAC
+2174,closed_loop
+2175,closed_loop
+2176,closed_loop
+2177,closed_loop
+2178,seawater cooling
+2179,IAC
+2180,DAC
+2181,IAC
+2182,closed_loop
+2183,closed_loop
+2184,once through
+2185,DAC
+2186,once through
+2187,closed_loop
+2188,closed_loop
+2189,closed_loop
+2190,closed_loop
+2191,closed_loop
+2192,closed_loop
+2193,closed_loop
+2194,closed_loop
+2195,IAC
+2196,closed_loop
+2197,DAC
+2198,closed_loop
+2199,closed_loop
+2200,closed_loop
+2201,once through
+2202,DAC
+2203,seawater cooling
+2204,once through
+2205,closed_loop
+2206,closed_loop
+2207,seawater cooling
+2208,DAC
+2209,once through
+2210,closed_loop
+2211,once through
+2212,DAC
+2213,once through
+2214,IAC
+2215,closed_loop
+2216,closed_loop
+2217,closed_loop
+2218,closed_loop
+2219,closed_loop
+2220,closed_loop
+2221,DAC
+2222,closed_loop
+2223,closed_loop
+2224,closed_loop
+2225,closed_loop
+2226,closed_loop
+2227,closed_loop
+2228,closed_loop
+2229,closed_loop
+2230,IAC
+2231,DAC
+2232,seawater cooling
+2233,closed_loop
+2234,closed_loop
+2235,once through
+2236,closed_loop
+2237,closed_loop
+2238,once through
+2239,closed_loop
+2240,closed_loop
+2241,closed_loop
+2242,IAC
+2243,seawater cooling
+2244,closed_loop
+2245,closed_loop
+2246,once through
+2247,once through
+2248,closed_loop
+2249,closed_loop
+2250,closed_loop
+2251,closed_loop
+2252,once through
+2253,closed_loop
+2254,closed_loop
+2255,closed_loop
+2256,seawater cooling
+2257,closed_loop
+2258,once through
+2259,closed_loop
+2260,closed_loop
+2261,seawater cooling
+2262,closed_loop
+2263,closed_loop
+2264,closed_loop
+2265,closed_loop
+2266,closed_loop
+2267,IAC
+2268,DAC
+2269,closed_loop
+2270,once through
+2271,closed_loop
+2272,once through
+2273,closed_loop
+2274,DAC
+2275,DAC
+2276,once through
+2277,closed_loop
+2278,IAC
+2279,IAC
+2280,closed_loop
+2281,once through
+2282,closed_loop
+2283,IAC
+2284,closed_loop
+2285,DAC
+2286,once through
+2287,closed_loop
+2288,seawater cooling
+2289,once through
+2290,closed_loop
+2291,once through
+2292,once through
+2293,DAC
+2294,closed_loop
+2295,closed_loop
+2296,IAC
+2297,closed_loop
+2298,closed_loop
+2299,once through
+2300,closed_loop
+2301,DAC
+2302,once through
+2303,closed_loop
+2304,closed_loop
+2305,once through
+2306,closed_loop
+2307,closed_loop
+2308,closed_loop
+2309,closed_loop
+2310,DAC
+2311,closed_loop
+2312,closed_loop
+2313,closed_loop
+2314,DAC
+2315,DAC
+2316,DAC
+2317,closed_loop
+2318,closed_loop
+2319,closed_loop
+2320,closed_loop
+2321,closed_loop
+2322,closed_loop
+2323,once through
+2324,closed_loop
+2325,IAC
+2326,closed_loop
+2327,closed_loop
+2328,closed_loop
+2329,closed_loop
+2330,closed_loop
+2331,closed_loop
+2332,closed_loop
+2333,closed_loop
+2334,closed_loop
+2335,closed_loop
+2336,closed_loop
+2337,once through
+2338,seawater cooling
+2339,closed_loop
+2340,closed_loop
+2341,IAC
+2342,closed_loop
+2343,once through
+2344,closed_loop
+2345,seawater cooling
+2346,closed_loop
+2347,closed_loop
+2348,closed_loop
+2349,closed_loop
+2350,closed_loop
+2351,closed_loop
+2352,closed_loop
+2353,closed_loop
+2354,IAC
+2355,closed_loop
+2356,closed_loop
+2357,IAC
+2358,closed_loop
+2359,closed_loop
+2360,closed_loop
+2361,closed_loop
+2362,closed_loop
+2363,closed_loop
+2364,closed_loop
+2365,closed_loop
+2366,IAC
+2367,closed_loop
+2368,closed_loop
+2369,closed_loop
+2370,closed_loop
+2371,once through
+2372,closed_loop
+2373,closed_loop
+2374,closed_loop
+2375,closed_loop
+2376,closed_loop
+2377,closed_loop
+2378,closed_loop
+2379,closed_loop
+2380,closed_loop
+2381,closed_loop
+2382,closed_loop
+2383,once through
+2384,once through
+2385,seawater cooling
+2386,once through
+2387,closed_loop
+2388,closed_loop
+2389,closed_loop
+2390,closed_loop
+2391,closed_loop
+2392,DAC
+2393,closed_loop
+2394,closed_loop
+2395,closed_loop
+2396,DAC
+2397,IAC
+2398,once through
+2399,seawater cooling
+2400,closed_loop
+2401,closed_loop
+2402,closed_loop
+2403,closed_loop
+2404,closed_loop
+2405,once through
+2406,closed_loop
+2407,closed_loop
+2408,closed_loop
+2409,closed_loop
+2410,closed_loop
+2411,closed_loop
+2412,closed_loop
+2413,seawater cooling
+2414,seawater cooling
+2415,once through
+2416,closed_loop
+2417,once through
+2418,closed_loop
+2419,closed_loop
+2420,closed_loop
+2421,closed_loop
+2422,once through
+2423,closed_loop
+2424,once through
+2425,closed_loop
+2426,closed_loop
+2427,seawater cooling
+2428,closed_loop
+2429,closed_loop
+2430,closed_loop
+2431,closed_loop
+2432,closed_loop
+2433,closed_loop
+2434,closed_loop
+2435,closed_loop
+2436,closed_loop
+2437,IAC
+2438,closed_loop
+2439,closed_loop
+2440,closed_loop
+2441,closed_loop
+2442,closed_loop
+2443,once through
+2444,closed_loop
+2445,closed_loop
+2446,closed_loop
+2447,closed_loop
+2448,closed_loop
+2449,IAC
+2450,seawater cooling
+2451,closed_loop
+2452,once through
+2453,closed_loop
+2454,closed_loop
+2455,closed_loop
+2456,DAC
+2457,closed_loop
+2458,closed_loop
+2459,once through
+2460,closed_loop
+2461,DAC
+2462,once through
+2463,DAC
+2464,closed_loop
+2465,closed_loop
+2466,closed_loop
+2467,IAC
+2468,seawater cooling
+2469,closed_loop
+2470,closed_loop
+2471,closed_loop
+2472,closed_loop
+2473,closed_loop
+2474,once through
+2475,closed_loop
+2476,closed_loop
+2477,closed_loop
+2478,IAC
+2479,closed_loop
+2480,closed_loop
+2481,closed_loop
+2482,seawater cooling
+2483,once through
+2484,once through
+2485,DAC
+2486,closed_loop
+2487,closed_loop
+2488,closed_loop
+2489,closed_loop
+2490,closed_loop
+2491,closed_loop
+2492,DAC
+2493,DAC
+2494,closed_loop
+2495,closed_loop
+2496,closed_loop
+2497,closed_loop
+2498,once through
+2499,closed_loop
+2500,IAC
+2501,IAC
+2502,closed_loop
+2503,seawater cooling
+2504,closed_loop
+2505,closed_loop
+2506,DAC
+2507,seawater cooling
+2508,closed_loop
+2509,closed_loop
+2510,once through
+2511,once through
+2512,closed_loop
+2513,IAC
+2514,seawater cooling
+2515,closed_loop
+2516,seawater cooling
+2517,DAC
+2518,closed_loop
+2519,DAC
+2520,closed_loop
+2521,seawater cooling
+2522,once through
+2523,closed_loop
+2524,IAC
+2525,closed_loop
+2526,closed_loop
+2527,closed_loop
+2528,closed_loop
+2529,closed_loop
+2530,closed_loop
+2531,closed_loop
+2532,once through
+2533,closed_loop
+2534,closed_loop
+2535,DAC
+2536,once through
+2537,seawater cooling
+2538,closed_loop
+2539,closed_loop
+2540,once through
+2541,closed_loop
+2542,closed_loop
+2543,seawater cooling
+2544,closed_loop
+2545,once through
+2546,DAC
+2547,closed_loop
+2548,closed_loop
+2549,closed_loop
+2550,seawater cooling
+2551,once through
+2552,closed_loop
+2553,closed_loop
+2554,closed_loop
+2555,once through
+2556,DAC
+2557,closed_loop
+2558,closed_loop
+2559,closed_loop
+2560,DAC
+2561,once through
+2562,closed_loop
+2563,closed_loop
+2564,closed_loop
+2565,DAC
+2566,closed_loop
+2567,DAC
+2568,closed_loop
+2569,closed_loop
+2570,closed_loop
+2571,closed_loop
+2572,once through
+2573,closed_loop
+2574,DAC
+2575,DAC
+2576,closed_loop
+2577,closed_loop
+2578,closed_loop
+2579,once through
+2580,closed_loop
+2581,DAC
+2582,closed_loop
+2583,closed_loop
+2584,closed_loop
+2585,closed_loop
+2586,seawater cooling
+2587,closed_loop
+2588,closed_loop
+2589,once through
+2590,seawater cooling
+2591,IAC
+2592,closed_loop
+2593,closed_loop
+2594,DAC
+2595,seawater cooling
+2596,closed_loop
+2597,IAC
+2598,closed_loop
+2599,IAC
+2600,closed_loop
+2601,closed_loop
+2602,seawater cooling
+2603,seawater cooling
+2604,closed_loop
+2605,closed_loop
+2606,once through
+2607,closed_loop
+2608,once through
+2609,DAC
+2610,closed_loop
+2611,closed_loop
+2612,DAC
+2613,DAC
+2614,IAC
+2615,once through
+2616,closed_loop
+2617,once through
+2618,once through
+2619,closed_loop
+2620,seawater cooling
+2621,DAC
+2622,IAC
+2623,seawater cooling
+2624,once through
+2625,closed_loop
+2626,closed_loop
+2627,closed_loop
+2628,closed_loop
+2629,DAC
+2630,DAC
+2631,closed_loop
+2632,closed_loop
+2633,closed_loop
+2634,closed_loop
+2635,closed_loop
+2636,once through
+2637,seawater cooling
+2638,closed_loop
+2639,closed_loop
+2640,once through
+2641,closed_loop
+2642,closed_loop
+2643,closed_loop
+2644,closed_loop
+2645,DAC
+2646,IAC
+2647,closed_loop
+2648,closed_loop
+2649,closed_loop
+2650,closed_loop
+2651,DAC
+2652,DAC
+2653,closed_loop
+2654,closed_loop
+2655,closed_loop
+2656,closed_loop
+2657,closed_loop
+2658,seawater cooling
+2659,closed_loop
+2660,closed_loop
+2661,seawater cooling
+2662,once through
+2663,closed_loop
+2664,closed_loop
+2665,closed_loop
+2666,closed_loop
+2667,seawater cooling
+2668,closed_loop
+2669,closed_loop
+2670,closed_loop
+2671,closed_loop
+2672,once through
+2673,once through
+2674,seawater cooling
+2675,IAC
+2676,closed_loop
+2677,closed_loop
+2678,closed_loop
+2679,closed_loop
+2680,closed_loop
+2681,closed_loop
+2682,IAC
+2683,once through
+2684,DAC
+2685,closed_loop
+2686,seawater cooling
+2687,closed_loop
+2688,seawater cooling
+2689,closed_loop
+2690,closed_loop
+2691,closed_loop
+2692,closed_loop
+2693,closed_loop
+2694,closed_loop
+2695,DAC
+2696,closed_loop
+2697,IAC
+2698,closed_loop
+2699,closed_loop
+2700,closed_loop
+2701,IAC
+2702,closed_loop
+2703,seawater cooling
+2704,closed_loop
+2705,closed_loop
+2706,closed_loop
+2707,closed_loop
+2708,DAC
+2709,IAC
+2710,closed_loop
+2711,closed_loop
+2712,closed_loop
+2713,once through
+2714,closed_loop
+2715,IAC
+2716,seawater cooling
+2717,IAC
+2718,DAC
+2719,once through
+2720,closed_loop
+2721,closed_loop
+2722,closed_loop
+2723,closed_loop
+2724,once through
+2725,DAC
+2726,closed_loop
+2727,DAC
+2728,closed_loop
+2729,closed_loop
+2730,seawater cooling
+2731,seawater cooling
+2732,DAC
+2733,closed_loop
+2734,closed_loop
+2735,closed_loop
+2736,closed_loop
+2737,DAC
+2738,closed_loop
+2739,IAC
+2740,closed_loop
+2741,once through
+2742,closed_loop
+2743,closed_loop
+2744,seawater cooling
+2745,closed_loop
+2746,seawater cooling
+2747,once through
+2748,closed_loop
+2749,closed_loop
+2750,closed_loop
+2751,closed_loop
+2752,IAC
+2753,closed_loop
+2754,DAC
+2755,closed_loop
+2756,closed_loop
+2757,closed_loop
+2758,closed_loop
+2759,closed_loop
+2760,closed_loop
+2761,DAC
+2762,DAC
+2763,closed_loop
+2764,closed_loop
+2765,closed_loop
+2766,closed_loop
+2767,closed_loop
+2768,closed_loop
+2769,closed_loop
+2770,once through
+2771,seawater cooling
+2772,closed_loop
+2773,closed_loop
+2774,closed_loop
+2775,once through
+2776,closed_loop
+2777,closed_loop
+2778,once through
+2779,closed_loop
+2780,closed_loop
+2781,closed_loop
+2782,closed_loop
+2783,DAC
+2784,closed_loop
+2785,once through
+2786,once through
+2787,closed_loop
+2788,closed_loop
+2789,once through
+2790,closed_loop
+2791,closed_loop
+2792,closed_loop
+2793,closed_loop
+2794,once through
+2795,DAC
+2796,closed_loop
+2797,closed_loop
+2798,once through
+2799,DAC
+2800,once through
+2801,closed_loop
+2802,closed_loop
+2803,closed_loop
+2804,closed_loop
+2805,closed_loop
+2806,closed_loop
+2807,once through
+2808,seawater cooling
+2809,once through
+2810,closed_loop
+2811,seawater cooling
+2812,DAC
+2813,closed_loop
+2814,DAC
+2815,closed_loop
+2816,closed_loop
+2817,once through
+2818,closed_loop
+2819,closed_loop
+2820,closed_loop
+2821,IAC
+2822,closed_loop
+2823,DAC
+2824,closed_loop
+2825,closed_loop
+2826,closed_loop
+2827,closed_loop
+2828,closed_loop
+2829,DAC
+2830,closed_loop
+2831,once through
+2832,closed_loop
+2833,closed_loop
+2834,closed_loop
+2835,closed_loop
+2836,closed_loop
+2837,seawater cooling
+2838,closed_loop
+2839,closed_loop
+2840,closed_loop
+2841,closed_loop
+2842,closed_loop
+2843,DAC
+2844,closed_loop
+2845,closed_loop
+2846,closed_loop
+2847,closed_loop
+2848,closed_loop
+2849,closed_loop
+2850,closed_loop
+2851,closed_loop
+2852,once through
+2853,DAC
+2854,closed_loop
+2855,once through
+2856,closed_loop
+2857,DAC
+2858,closed_loop
+2859,closed_loop
+2860,closed_loop
+2861,seawater cooling
+2862,DAC
+2863,closed_loop
+2864,closed_loop
+2865,once through
+2866,closed_loop
+2867,once through
+2868,closed_loop
+2869,once through
+2870,closed_loop
+2871,closed_loop
+2872,once through
+2873,closed_loop
+2874,closed_loop
+2875,closed_loop
+2876,closed_loop
+2877,closed_loop
+2878,once through
+2879,seawater cooling
+2880,once through
+2881,closed_loop
+2882,once through
+2883,closed_loop
+2884,closed_loop
+2885,closed_loop
+2886,once through
+2887,closed_loop
+2888,closed_loop
+2889,closed_loop
+2890,closed_loop
+2891,closed_loop
+2892,closed_loop
+2893,once through
+2894,once through
+2895,closed_loop
+2896,closed_loop
+2897,closed_loop
+2898,closed_loop
+2899,seawater cooling
+2900,seawater cooling
+2901,closed_loop
+2902,IAC
+2903,closed_loop
+2904,closed_loop
+2905,closed_loop
+2906,once through
+2907,closed_loop
+2908,closed_loop
+2909,once through
+2910,seawater cooling
+2911,closed_loop
+2912,closed_loop
+2913,once through
+2914,closed_loop
+2915,seawater cooling
+2916,once through
+2917,closed_loop
+2918,once through
+2919,once through
+2920,DAC
+2921,closed_loop
+2922,closed_loop
+2923,closed_loop
+2924,closed_loop
+2925,closed_loop
+2926,seawater cooling
+2927,closed_loop
+2928,closed_loop
+2929,closed_loop
+2930,closed_loop
+2931,once through
+2932,closed_loop
+2933,closed_loop
+2934,closed_loop
+2935,closed_loop
+2936,closed_loop
+2937,closed_loop
+2938,once through
+2939,closed_loop
+2940,closed_loop
+2941,closed_loop
+2942,once through
+2943,seawater cooling
+2944,once through
+2945,closed_loop
+2946,closed_loop
+2947,IAC
+2948,closed_loop
+2949,closed_loop
+2950,closed_loop
+2951,once through
+2952,once through
+2953,seawater cooling
+2954,DAC
+2955,closed_loop
+2956,closed_loop
+2957,closed_loop
+2958,closed_loop
+2959,closed_loop
+2960,once through
+2961,closed_loop
+2962,seawater cooling
+2963,closed_loop
+2964,closed_loop
+2965,closed_loop
+2966,IAC
+2967,closed_loop
+2968,closed_loop
+2969,closed_loop
+2970,closed_loop
+2971,closed_loop
+2972,closed_loop
+2973,DAC
+2974,seawater cooling
+2975,closed_loop
+2976,DAC
+2977,closed_loop
+2978,closed_loop
+2979,DAC
+2980,closed_loop
+2981,closed_loop
+2982,closed_loop
+2983,closed_loop
+2984,closed_loop
+2985,DAC
+2986,IAC
+2987,once through
+2988,once through
+2989,closed_loop
+2990,closed_loop
+2991,closed_loop
+2992,seawater cooling
+2993,closed_loop
+2994,seawater cooling
+2995,closed_loop
+2996,closed_loop
+2997,closed_loop
+2998,closed_loop
+2999,seawater cooling
+3000,closed_loop
+3001,closed_loop
+3002,closed_loop
+3003,DAC
+3004,seawater cooling
+3005,closed_loop
+3006,DAC
+3007,closed_loop
+3008,closed_loop
+3009,closed_loop
+3010,closed_loop
+3011,closed_loop
+3012,IAC
+3013,closed_loop
+3014,IAC
+3015,IAC
+3016,closed_loop
+3017,closed_loop
+3018,closed_loop
+3019,closed_loop
+3020,once through
+3021,closed_loop
+3022,closed_loop
+3023,DAC
+3024,closed_loop
+3025,closed_loop
+3026,DAC
+3027,closed_loop
+3028,closed_loop
+3029,closed_loop
+3030,once through
+3031,closed_loop
+3032,closed_loop
+3033,once through
+3034,seawater cooling
+3035,closed_loop
+3036,once through
+3037,closed_loop
+3038,once through
+3039,closed_loop
+3040,closed_loop
+3041,IAC
+3042,closed_loop
+3043,closed_loop
+3044,closed_loop
+3045,closed_loop
+3046,once through
+3047,once through
+3048,DAC
+3049,closed_loop
+3050,DAC
+3051,DAC
+3052,once through
+3053,closed_loop
+3054,closed_loop
+3055,closed_loop
+3056,closed_loop
+3057,closed_loop
+3058,closed_loop
+3059,closed_loop
+3060,DAC
+3061,IAC
+3062,closed_loop
+3063,IAC
+3064,seawater cooling
+3065,closed_loop
+3066,closed_loop
+3067,seawater cooling
+3068,closed_loop
+3069,closed_loop
+3070,closed_loop
+3071,closed_loop
+3072,DAC
+3073,closed_loop
+3074,closed_loop
+3075,DAC
+3076,closed_loop
+3077,seawater cooling
+3078,closed_loop
+3079,closed_loop
+3080,closed_loop
+3081,closed_loop
+3082,closed_loop
+3083,closed_loop
+3084,closed_loop
+3085,closed_loop
+3086,DAC
+3087,closed_loop
+3088,closed_loop
+3089,closed_loop
+3090,IAC
+3091,closed_loop
+3092,once through
+3093,DAC
+3094,once through
+3095,closed_loop
+3096,DAC
+3097,closed_loop
+3098,closed_loop
+3099,DAC
+3100,DAC
+3101,closed_loop
+3102,seawater cooling
+3103,closed_loop
+3104,once through
+3105,closed_loop
+3106,DAC
+3107,closed_loop
+3108,closed_loop
+3109,closed_loop
+3110,once through
+3111,closed_loop
+3112,closed_loop
+3113,once through
+3114,closed_loop
+3115,DAC
+3116,once through
+3117,DAC
+3118,DAC
+3119,seawater cooling
+3120,closed_loop
+3121,closed_loop
+3122,once through
+3123,seawater cooling
+3124,DAC
+3125,closed_loop
+3126,closed_loop
+3127,closed_loop
+3128,closed_loop
+3129,closed_loop
+3130,closed_loop
+3131,closed_loop
+3132,closed_loop
+3133,DAC
+3134,once through
+3135,DAC
+3136,DAC
+3137,once through
+3138,closed_loop
+3139,closed_loop
+3140,closed_loop
+3141,DAC
+3142,closed_loop
+3143,once through
+3144,closed_loop
+3145,DAC
+3146,seawater cooling
+3147,closed_loop
+3148,closed_loop
+3149,seawater cooling
+3150,closed_loop
+3151,closed_loop
+3152,closed_loop
+3153,closed_loop
+3154,seawater cooling
+3155,seawater cooling
+3156,DAC
+3157,DAC
+3158,seawater cooling
+3159,DAC
+3160,closed_loop
+3161,closed_loop
+3162,IAC
+3163,once through
+3164,seawater cooling
+3165,closed_loop
+3166,IAC
+3167,DAC
+3168,seawater cooling
+3169,closed_loop
+3170,closed_loop
+3171,closed_loop
+3172,closed_loop
+3173,closed_loop
+3174,closed_loop
+3175,closed_loop
+3176,closed_loop
+3177,closed_loop
+3178,closed_loop
+3179,closed_loop
+3180,closed_loop
+3181,DAC
+3182,closed_loop
+3183,closed_loop
+3184,DAC
+3185,DAC
+3186,closed_loop
+3187,closed_loop
+3188,seawater cooling
+3189,closed_loop
+3190,seawater cooling
+3191,closed_loop
+3192,DAC
+3193,closed_loop
+3194,DAC
+3195,once through
+3196,closed_loop
+3197,seawater cooling
+3198,closed_loop
+3199,closed_loop
+3200,IAC
+3201,once through
+3202,DAC
+3203,seawater cooling
+3204,closed_loop
+3205,closed_loop
+3206,closed_loop
+3207,closed_loop
+3208,DAC
+3209,closed_loop
+3210,DAC
+3211,once through
+3212,closed_loop
+3213,DAC
+3214,DAC
+3215,closed_loop
+3216,closed_loop
+3217,once through
+3218,DAC
+3219,closed_loop
+3220,once through
+3221,closed_loop
+3222,closed_loop
+3223,closed_loop
+3224,closed_loop
+3225,closed_loop
+3226,closed_loop
+3227,closed_loop
+3228,seawater cooling
+3229,DAC
+3230,closed_loop
+3231,once through
+3232,closed_loop
+3233,closed_loop
+3234,closed_loop
+3235,DAC
+3236,closed_loop
+3237,closed_loop
+3238,seawater cooling
+3239,once through
+3240,closed_loop
+3241,once through
+3242,closed_loop
+3243,closed_loop
+3244,closed_loop
+3245,DAC
+3246,closed_loop
+3247,seawater cooling
+3248,seawater cooling
+3249,closed_loop
+3250,closed_loop
+3251,DAC
+3252,closed_loop
+3253,closed_loop
+3254,IAC
+3255,closed_loop
+3256,closed_loop
+3257,once through
+3258,closed_loop
+3259,closed_loop
+3260,closed_loop
+3261,seawater cooling
+3262,seawater cooling
+3263,closed_loop
+3264,IAC
+3265,closed_loop
+3266,closed_loop
+3267,DAC
+3268,closed_loop
+3269,closed_loop
+3270,DAC
+3271,closed_loop
+3272,IAC
+3273,IAC
+3274,closed_loop
+3275,closed_loop
+3276,closed_loop
+3277,closed_loop
+3278,closed_loop
+3279,once through
+3280,closed_loop
+3281,once through
+3282,closed_loop
+3283,closed_loop
+3284,seawater cooling
+3285,closed_loop
+3286,closed_loop
+3287,closed_loop
+3288,closed_loop
+3289,DAC
+3290,closed_loop
+3291,seawater cooling
+3292,seawater cooling
+3293,DAC
+3294,DAC
+3295,DAC
+3296,closed_loop
+3297,closed_loop
+3298,closed_loop
+3299,closed_loop
+3300,closed_loop
+3301,seawater cooling
+3302,closed_loop
+3303,IAC
+3304,IAC
+3305,seawater cooling
+3306,closed_loop
+3307,once through
+3308,closed_loop
+3309,IAC
+3310,DAC
+3311,closed_loop
+3312,seawater cooling
+3313,DAC
+3314,closed_loop
+3315,closed_loop
+3316,closed_loop
+3317,once through
+3318,once through
+3319,closed_loop
+3320,closed_loop
+3321,closed_loop
+3322,seawater cooling
+3323,closed_loop
+3324,closed_loop
+3325,closed_loop
+3326,closed_loop
+3327,closed_loop
+3328,closed_loop
+3329,closed_loop
+3330,closed_loop
+3331,IAC
+3332,closed_loop
+3333,closed_loop
+3334,closed_loop
+3335,closed_loop
+3336,closed_loop
+3337,closed_loop
+3338,DAC
+3339,seawater cooling
+3340,closed_loop
+3341,closed_loop
+3342,DAC
+3343,once through
+3344,seawater cooling
+3345,closed_loop
+3346,closed_loop
+3347,DAC
+3348,closed_loop
+3349,closed_loop
+3350,closed_loop
+3351,closed_loop
+3352,closed_loop
+3353,closed_loop
+3354,closed_loop
+3355,DAC
+3356,once through
+3357,closed_loop
+3358,closed_loop
+3359,closed_loop
+3360,closed_loop
+3361,once through
+3362,closed_loop
+3363,DAC
+3364,closed_loop
+3365,DAC
+3366,once through
+3367,closed_loop
+3368,closed_loop
+3369,once through
+3370,closed_loop
+3371,closed_loop
+3372,closed_loop
+3373,closed_loop
+3374,IAC
+3375,once through
+3376,closed_loop
+3377,once through
+3378,seawater cooling
+3379,closed_loop
+3380,closed_loop
+3381,closed_loop
+3382,closed_loop
+3383,DAC
+3384,closed_loop
+3385,closed_loop
+3386,closed_loop
+3387,DAC
+3388,closed_loop
+3389,seawater cooling
+3390,once through
+3391,IAC
+3392,closed_loop
+3393,closed_loop
+3394,DAC
+3395,closed_loop
+3396,once through
+3397,once through
+3398,once through
+3399,seawater cooling
+3400,closed_loop
+3401,closed_loop
+3402,once through
+3403,closed_loop
+3404,closed_loop
+3405,closed_loop
+3406,closed_loop
+3407,seawater cooling
+3408,closed_loop
+3409,DAC
+3410,once through
+3411,closed_loop
+3412,closed_loop
+3413,closed_loop
+3414,once through
+3415,closed_loop
+3416,once through
+3417,once through
+3418,closed_loop
+3419,closed_loop
+3420,closed_loop
+3421,closed_loop
+3422,closed_loop
+3423,closed_loop
+3424,DAC
+3425,once through
+3426,once through
+3427,closed_loop
+3428,closed_loop
+3429,once through
+3430,once through
+3431,closed_loop
+3432,closed_loop
+3433,closed_loop
+3434,seawater cooling
+3435,closed_loop
+3436,closed_loop
+3437,closed_loop
+3438,once through
+3439,closed_loop
+3440,closed_loop
+3441,DAC
+3442,closed_loop
+3443,closed_loop
+3444,closed_loop
+3445,once through
+3446,seawater cooling
+3447,closed_loop
+3448,closed_loop
+3449,DAC
+3450,seawater cooling
+3451,closed_loop
+3452,DAC
+3453,closed_loop
+3454,IAC
+3455,DAC
+3456,closed_loop
+3457,seawater cooling
+3458,once through
+3459,IAC
+3460,DAC
+3461,once through
+3462,closed_loop
+3463,seawater cooling
+3464,closed_loop
+3465,closed_loop
+3466,closed_loop
+3467,closed_loop
+3468,closed_loop
+3469,closed_loop
+3470,closed_loop
+3471,closed_loop
+3472,closed_loop
+3473,closed_loop
+3474,DAC
+3475,seawater cooling
+3476,closed_loop
+3477,closed_loop
+3478,closed_loop
+3479,IAC
+3480,closed_loop
+3481,once through
+3482,closed_loop
+3483,seawater cooling
+3484,seawater cooling
+3485,DAC
+3486,closed_loop
+3487,closed_loop
+3488,once through
+3489,once through
+3490,closed_loop
+3491,closed_loop
+3492,once through
+3493,closed_loop
+3494,seawater cooling
+3495,closed_loop
+3496,closed_loop
+3497,DAC
+3498,closed_loop
+3499,closed_loop
+3500,once through
+3501,closed_loop
+3502,DAC
+3503,closed_loop
+3504,closed_loop
+3505,closed_loop
+3506,closed_loop
+3507,once through
+3508,closed_loop
+3509,closed_loop
+3510,closed_loop
+3511,closed_loop
+3512,closed_loop
+3513,DAC
+3514,closed_loop
+3515,seawater cooling
+3516,seawater cooling
+3517,closed_loop
+3518,DAC
+3519,DAC
+3520,closed_loop
+3521,DAC
+3522,closed_loop
+3523,seawater cooling
+3524,IAC
+3525,closed_loop
+3526,closed_loop
+3527,DAC
+3528,once through
+3529,once through
+3530,closed_loop
+3531,closed_loop
+3532,closed_loop
+3533,closed_loop
+3534,closed_loop
+3535,closed_loop
+3536,once through
+3537,closed_loop
+3538,once through
+3539,DAC
+3540,closed_loop
+3541,closed_loop
+3542,DAC
+3543,seawater cooling
+3544,closed_loop
+3545,closed_loop
+3546,once through
+3547,once through
+3548,closed_loop
+3549,once through
+3550,closed_loop
+3551,closed_loop
+3552,DAC
+3553,closed_loop
+3554,closed_loop
+3555,once through
+3556,closed_loop
+3557,closed_loop
+3558,closed_loop
+3559,closed_loop
+3560,once through
+3561,closed_loop
+3562,closed_loop
+3563,DAC
+3564,DAC
+3565,closed_loop
+3566,closed_loop
+3567,DAC
+3568,closed_loop
+3569,once through
+3570,closed_loop
+3571,closed_loop
+3572,closed_loop
+3573,closed_loop
+3574,DAC
+3575,IAC
+3576,closed_loop
+3577,closed_loop
+3578,closed_loop
+3579,seawater cooling
+3580,closed_loop
+3581,DAC
+3582,once through
+3583,DAC
+3584,closed_loop
+3585,DAC
+3586,closed_loop
+3587,closed_loop
+3588,closed_loop
+3589,closed_loop
+3590,DAC
+3591,closed_loop
+3592,once through
+3593,closed_loop
+3594,seawater cooling
+3595,once through
+3596,closed_loop
+3597,closed_loop
+3598,seawater cooling
+3599,closed_loop
+3600,closed_loop
+3601,closed_loop
+3602,closed_loop
+3603,closed_loop
+3604,closed_loop
+3605,IAC
+3606,closed_loop
+3607,closed_loop
+3608,closed_loop
+3609,closed_loop
+3610,closed_loop
+3611,once through
+3612,once through
+3613,closed_loop
+3614,closed_loop
+3615,closed_loop
+3616,closed_loop
+3617,closed_loop
+3618,closed_loop
+3619,once through
+3620,closed_loop
+3621,closed_loop
+3622,closed_loop
+3623,closed_loop
+3624,seawater cooling
+3625,DAC
+3626,closed_loop
+3627,DAC
+3628,closed_loop
+3629,once through
+3630,closed_loop
+3631,closed_loop
+3632,IAC
+3633,DAC
+3634,DAC
+3635,closed_loop
+3636,IAC
+3637,once through
+3638,closed_loop
+3639,closed_loop
+3640,DAC
+3641,closed_loop
+3642,closed_loop
+3643,closed_loop
+3644,closed_loop
+3645,DAC
+3646,closed_loop
+3647,closed_loop
+3648,closed_loop
+3649,closed_loop
+3650,closed_loop
+3651,closed_loop
+3652,closed_loop
+3653,closed_loop
+3654,closed_loop
+3655,closed_loop
+3656,closed_loop
+3657,closed_loop
+3658,DAC
+3659,DAC
+3660,seawater cooling
+3661,closed_loop
+3662,closed_loop
+3663,once through
+3664,closed_loop
+3665,closed_loop
+3666,closed_loop
+3667,seawater cooling
+3668,closed_loop
+3669,closed_loop
+3670,once through
+3671,closed_loop
+3672,DAC
+3673,DAC
+3674,seawater cooling
+3675,closed_loop
+3676,closed_loop
+3677,closed_loop
+3678,closed_loop
+3679,closed_loop
+3680,once through
+3681,closed_loop
+3682,closed_loop
+3683,closed_loop
+3684,closed_loop
+3685,closed_loop
+3686,closed_loop
+3687,closed_loop
+3688,closed_loop
+3689,closed_loop
+3690,once through
+3691,closed_loop
+3692,closed_loop
+3693,closed_loop
+3694,once through
+3695,once through
+3696,once through
+3697,DAC
+3698,DAC
+3699,closed_loop
+3700,once through
+3701,closed_loop
+3702,closed_loop
+3703,closed_loop
+3704,closed_loop
+3705,seawater cooling
+3706,closed_loop
+3707,closed_loop
+3708,closed_loop
+3709,once through
+3710,DAC
+3711,closed_loop
+3712,DAC
+3713,closed_loop
+3714,DAC
+3715,closed_loop
+3716,IAC
+3717,closed_loop
+3718,closed_loop
+3719,closed_loop
+3720,closed_loop
+3721,closed_loop
+3722,closed_loop
+3723,closed_loop
+3724,closed_loop
+3725,closed_loop
+3726,closed_loop
+3727,closed_loop
+3728,DAC
+3729,closed_loop
+3730,seawater cooling
+3731,seawater cooling
+3732,closed_loop
+3733,IAC
+3734,closed_loop
+3735,closed_loop
+3736,DAC
+3737,closed_loop
+3738,seawater cooling
+3739,closed_loop
+3740,DAC
+3741,closed_loop
+3742,closed_loop
+3743,seawater cooling
+3744,closed_loop
+3745,DAC
+3746,closed_loop
+3747,closed_loop
+3748,closed_loop
+3749,closed_loop
+3750,closed_loop
+3751,DAC
+3752,once through
+3753,closed_loop
+3754,seawater cooling
+3755,once through
+3756,closed_loop
+3757,DAC
+3758,closed_loop
+3759,DAC
+3760,closed_loop
+3761,closed_loop
+3762,closed_loop
+3763,once through
+3764,closed_loop
+3765,closed_loop
+3766,DAC
+3767,IAC
+3768,DAC
+3769,seawater cooling
+3770,closed_loop
+3771,closed_loop
+3772,closed_loop
+3773,closed_loop
+3774,closed_loop
+3775,closed_loop
+3776,closed_loop
+3777,DAC
+3778,DAC
+3779,closed_loop
+3780,once through
+3781,seawater cooling
+3782,closed_loop
+3783,closed_loop
+3784,DAC
+3785,closed_loop
+3786,closed_loop
+3787,closed_loop
+3788,DAC
+3789,closed_loop
+3790,closed_loop
+3791,closed_loop
+3792,closed_loop
+3793,DAC
+3794,closed_loop
+3795,seawater cooling
+3796,closed_loop
+3797,closed_loop
+3798,closed_loop
+3799,closed_loop
+3800,closed_loop
+3801,once through
+3802,closed_loop
+3803,closed_loop
+3804,closed_loop
+3805,closed_loop
+3806,once through
+3807,seawater cooling
+3808,closed_loop
+3809,closed_loop
+3810,IAC
+3811,seawater cooling
+3812,DAC
+3813,closed_loop
+3814,closed_loop
+3815,once through
+3816,closed_loop
+3817,closed_loop
+3818,once through
+3819,DAC
+3820,closed_loop
+3821,DAC
+3822,closed_loop
+3823,DAC
+3824,closed_loop
+3825,closed_loop
+3826,IAC
+3827,seawater cooling
+3828,closed_loop
+3829,closed_loop
+3830,DAC
+3831,closed_loop
+3832,seawater cooling
+3833,DAC
+3834,once through
+3835,closed_loop
+3836,closed_loop
+3837,closed_loop
+3838,seawater cooling
+3839,closed_loop
+3840,closed_loop
+3841,closed_loop
+3842,once through
+3843,DAC
+3844,closed_loop
+3845,closed_loop
+3846,seawater cooling
+3847,once through
+3848,closed_loop
+3849,closed_loop
+3850,closed_loop
+3851,DAC
+3852,seawater cooling
+3853,once through
+3854,IAC
+3855,closed_loop
+3856,closed_loop
+3857,once through
+3858,once through
+3859,closed_loop
+3860,DAC
+3861,DAC
+3862,IAC
+3863,closed_loop
+3864,DAC
+3865,closed_loop
+3866,closed_loop
+3867,closed_loop
+3868,closed_loop
+3869,closed_loop
+3870,once through
+3871,closed_loop
+3872,closed_loop
+3873,closed_loop
+3874,closed_loop
+3875,closed_loop
+3876,DAC
+3877,closed_loop
+3878,closed_loop
+3879,closed_loop
+3880,closed_loop
+3881,DAC
+3882,once through
+3883,closed_loop
+3884,closed_loop
+3885,closed_loop
+3886,closed_loop
+3887,IAC
+3888,closed_loop
+3889,closed_loop
+3890,closed_loop
+3891,DAC
+3892,closed_loop
+3893,closed_loop
+3894,closed_loop
+3895,closed_loop
+3896,once through
+3897,once through
+3898,closed_loop
+3899,DAC
+3900,closed_loop
+3901,once through
+3902,once through
+3903,closed_loop
+3904,closed_loop
+3905,closed_loop
+3906,closed_loop
+3907,closed_loop
+3908,seawater cooling
+3909,seawater cooling
+3910,closed_loop
+3911,once through
+3912,closed_loop
+3913,closed_loop
+3914,closed_loop
+3915,once through
+3916,once through
+3917,closed_loop
+3918,closed_loop
+3919,closed_loop
+3920,DAC
+3921,seawater cooling
+3922,closed_loop
+3923,seawater cooling
+3924,once through
+3925,closed_loop
+3926,DAC
+3927,seawater cooling
+3928,closed_loop
+3929,closed_loop
+3930,closed_loop
+3931,closed_loop
+3932,closed_loop
+3933,DAC
+3934,DAC
+3935,closed_loop
+3936,DAC
+3937,closed_loop
+3938,closed_loop
+3939,closed_loop
+3940,closed_loop
+3941,seawater cooling
+3942,IAC
+3943,once through
+3944,closed_loop
+3945,closed_loop
+3946,seawater cooling
+3947,closed_loop
+3948,closed_loop
+3949,closed_loop
+3950,DAC
+3951,closed_loop
+3952,DAC
+3953,closed_loop
+3954,closed_loop
+3955,seawater cooling
+3956,DAC
+3957,seawater cooling
+3958,seawater cooling
+3959,closed_loop
+3960,closed_loop
+3961,closed_loop
+3962,closed_loop
+3963,closed_loop
+3964,seawater cooling
+3965,closed_loop
+3966,closed_loop
+3967,IAC
+3968,closed_loop
+3969,once through
+3970,IAC
+3971,closed_loop
+3972,DAC
+3973,closed_loop
+3974,closed_loop
+3975,closed_loop
+3976,closed_loop
+3977,IAC
+3978,closed_loop
+3979,closed_loop
+3980,once through
+3981,closed_loop
+3982,closed_loop
+3983,closed_loop
+3984,closed_loop
+3985,seawater cooling
+3986,closed_loop
+3987,closed_loop
+3988,closed_loop
+3989,IAC
+3990,closed_loop
+3991,closed_loop
+3992,closed_loop
+3993,closed_loop
+3994,closed_loop
+3995,closed_loop
+3996,closed_loop
+3997,seawater cooling
+3998,DAC
+3999,DAC
+4000,closed_loop
+4001,closed_loop
+4002,DAC
+4003,closed_loop
+4004,closed_loop
+4005,closed_loop
+4006,closed_loop
+4007,closed_loop
+4008,IAC
+4009,closed_loop
+4010,DAC
+4011,IAC
+4012,closed_loop
+4013,closed_loop
+4014,IAC
+4015,DAC
+4016,seawater cooling
+4017,seawater cooling
+4018,seawater cooling
+4019,IAC
+4020,once through
+4021,seawater cooling
+4022,closed_loop
+4023,DAC
+4024,closed_loop
+4025,closed_loop
+4026,closed_loop
+4027,closed_loop
+4028,DAC
+4029,closed_loop
+4030,once through
+4031,closed_loop
+4032,closed_loop
+4033,closed_loop
+4034,closed_loop
+4035,once through
+4036,closed_loop
+4037,closed_loop
+4038,closed_loop
+4039,closed_loop
+4040,once through
+4041,closed_loop
+4042,closed_loop
+4043,once through
+4044,closed_loop
+4045,closed_loop
+4046,closed_loop
+4047,closed_loop
+4048,closed_loop
+4049,closed_loop
+4050,closed_loop
+4051,closed_loop
+4052,seawater cooling
+4053,closed_loop
+4054,closed_loop
+4055,DAC
+4056,closed_loop
+4057,closed_loop
+4058,IAC
+4059,DAC
+4060,closed_loop
+4061,seawater cooling
+4062,DAC
+4063,closed_loop
+4064,DAC
+4065,closed_loop
+4066,closed_loop
+4067,closed_loop
+4068,seawater cooling
+4069,IAC
+4070,closed_loop
+4071,closed_loop
+4072,closed_loop
+4073,closed_loop
+4074,IAC
+4075,once through
+4076,closed_loop
+4077,closed_loop
+4078,closed_loop
+4079,seawater cooling
+4080,seawater cooling
+4081,closed_loop
+4082,DAC
+4083,closed_loop
+4084,closed_loop
+4085,closed_loop
+4086,closed_loop
+4087,IAC
+4088,closed_loop
+4089,once through
+4090,closed_loop
+4091,DAC
+4092,closed_loop
+4093,closed_loop
+4094,DAC
+4095,closed_loop
+4096,closed_loop
+4097,seawater cooling
+4098,once through
+4099,closed_loop
+4100,once through
+4101,DAC
+4102,closed_loop
+4103,once through
+4104,closed_loop
+4105,closed_loop
+4106,closed_loop
+4107,IAC
+4108,closed_loop
+4109,closed_loop
+4110,closed_loop
+4111,seawater cooling
+4112,IAC
+4113,DAC
+4114,closed_loop
+4115,once through
+4116,closed_loop
+4117,seawater cooling
+4118,IAC
+4119,IAC
+4120,DAC
+4121,closed_loop
+4122,closed_loop
+4123,closed_loop
+4124,DAC
+4125,closed_loop
+4126,once through
+4127,closed_loop
+4128,closed_loop
+4129,once through
+4130,closed_loop
+4131,once through
+4132,closed_loop
+4133,closed_loop
+4134,closed_loop
+4135,closed_loop
+4136,closed_loop
+4137,closed_loop
+4138,seawater cooling
+4139,seawater cooling
+4140,IAC
+4141,closed_loop
+4142,closed_loop
+4143,closed_loop
+4144,closed_loop
+4145,IAC
+4146,closed_loop
+4147,once through
+4148,closed_loop
+4149,DAC
+4150,DAC
+4151,DAC
+4152,IAC
+4153,once through
+4154,once through
+4155,closed_loop
+4156,closed_loop
+4157,once through
+4158,closed_loop
+4159,DAC
+4160,closed_loop
+4161,closed_loop
+4162,DAC
+4163,once through
+4164,closed_loop
+4165,closed_loop
+4166,closed_loop
+4167,closed_loop
+4168,closed_loop
+4169,closed_loop
+4170,closed_loop
+4171,closed_loop
+4172,seawater cooling
+4173,closed_loop
+4174,once through
+4175,closed_loop
+4176,closed_loop
+4177,closed_loop
+4178,closed_loop
+4179,closed_loop
+4180,once through
+4181,closed_loop
+4182,closed_loop
+4183,DAC
+4184,closed_loop
+4185,DAC
+4186,closed_loop
+4187,DAC
+4188,seawater cooling
+4189,once through
+4190,closed_loop
+4191,closed_loop
+4192,DAC
+4193,closed_loop
+4194,closed_loop
+4195,closed_loop
+4196,closed_loop
+4197,once through
+4198,closed_loop
+4199,closed_loop
+4200,closed_loop
+4201,seawater cooling
+4202,closed_loop
+4203,closed_loop
+4204,closed_loop
+4205,closed_loop
+4206,once through
+4207,closed_loop
+4208,closed_loop
+4209,closed_loop
+4210,closed_loop
+4211,seawater cooling
+4212,closed_loop
+4213,DAC
+4214,once through
+4215,closed_loop
+4216,IAC
+4217,closed_loop
+4218,closed_loop
+4219,seawater cooling
+4220,closed_loop
+4221,closed_loop
+4222,closed_loop
+4223,DAC
+4224,closed_loop
+4225,seawater cooling
+4226,DAC
+4227,closed_loop
+4228,closed_loop
+4229,closed_loop
+4230,closed_loop
+4231,once through
+4232,closed_loop
+4233,closed_loop
+4234,once through
+4235,DAC
+4236,closed_loop
+4237,seawater cooling
+4238,once through
+4239,closed_loop
+4240,once through
+4241,closed_loop
+4242,closed_loop
+4243,IAC
+4244,closed_loop
+4245,IAC
+4246,closed_loop
+4247,closed_loop
+4248,once through
+4249,DAC
+4250,closed_loop
+4251,once through
+4252,closed_loop
+4253,seawater cooling
+4254,closed_loop
+4255,closed_loop
+4256,IAC
+4257,closed_loop
+4258,IAC
+4259,closed_loop
+4260,closed_loop
+4261,closed_loop
+4262,seawater cooling
+4263,closed_loop
+4264,closed_loop
+4265,DAC
+4266,once through
+4267,closed_loop
+4268,once through
+4269,seawater cooling
+4270,once through
+4271,closed_loop
+4272,closed_loop
+4273,closed_loop
+4274,closed_loop
+4275,DAC
+4276,closed_loop
+4277,closed_loop
+4278,closed_loop
+4279,IAC
+4280,closed_loop
+4281,closed_loop
+4282,closed_loop
+4283,closed_loop
+4284,closed_loop
+4285,DAC
+4286,closed_loop
+4287,closed_loop
+4288,seawater cooling
+4289,seawater cooling
+4290,closed_loop
+4291,closed_loop
+4292,once through
+4293,closed_loop
+4294,closed_loop
+4295,closed_loop
+4296,seawater cooling
+4297,closed_loop
+4298,once through
+4299,closed_loop
+4300,DAC
+4301,closed_loop
+4302,closed_loop
+4303,DAC
+4304,closed_loop
+4305,once through
+4306,DAC
+4307,IAC
+4308,closed_loop
+4309,once through
+4310,closed_loop
+4311,closed_loop
+4312,DAC
+4313,closed_loop
+4314,IAC
+4315,closed_loop
+4316,closed_loop
+4317,closed_loop
+4318,DAC
+4319,closed_loop
+4320,closed_loop
+4321,closed_loop
+4322,IAC
+4323,closed_loop
+4324,closed_loop
+4325,closed_loop
+4326,closed_loop
+4327,closed_loop
+4328,once through
+4329,closed_loop
+4330,closed_loop
+4331,closed_loop
+4332,closed_loop
+4333,DAC
+4334,seawater cooling
+4335,seawater cooling
+4336,closed_loop
+4337,DAC
+4338,seawater cooling
+4339,IAC
+4340,closed_loop
+4341,once through
+4342,closed_loop
+4343,once through
+4344,closed_loop
+4345,closed_loop
+4346,closed_loop
+4347,closed_loop
+4348,once through
+4349,closed_loop
+4350,closed_loop
+4351,once through
+4352,seawater cooling
+4353,DAC
+4354,closed_loop
+4355,once through
+4356,closed_loop
+4357,closed_loop
+4358,seawater cooling
+4359,IAC
+4360,seawater cooling
+4361,closed_loop
+4362,closed_loop
+4363,closed_loop
+4364,DAC
+4365,closed_loop
+4366,IAC
+4367,closed_loop
+4368,closed_loop
+4369,closed_loop
+4370,closed_loop
+4371,DAC
+4372,seawater cooling
+4373,closed_loop
+4374,once through
+4375,once through
+4376,closed_loop
+4377,seawater cooling
+4378,IAC
+4379,IAC
+4380,closed_loop
+4381,once through
+4382,closed_loop
+4383,closed_loop
+4384,closed_loop
+4385,closed_loop
+4386,closed_loop
+4387,DAC
+4388,closed_loop
+4389,closed_loop
+4390,closed_loop
+4391,closed_loop
+4392,seawater cooling
+4393,DAC
+4394,closed_loop
+4395,once through
+4396,once through
+4397,seawater cooling
+4398,closed_loop
+4399,DAC
+4400,IAC
+4401,closed_loop
+4402,DAC
+4403,DAC
+4404,once through
+4405,closed_loop
+4406,seawater cooling
+4407,closed_loop
+4408,seawater cooling
+4409,closed_loop
+4410,seawater cooling
+4411,DAC
+4412,closed_loop
+4413,seawater cooling
+4414,DAC
+4415,closed_loop
+4416,DAC
+4417,DAC
+4418,DAC
+4419,closed_loop
+4420,DAC
+4421,closed_loop
+4422,closed_loop
+4423,DAC
+4424,seawater cooling
+4425,DAC
+4426,seawater cooling
+4427,closed_loop
+4428,DAC
+4429,closed_loop
+4430,closed_loop
+4431,closed_loop
+4432,IAC
+4433,seawater cooling
+4434,once through
+4435,DAC
+4436,closed_loop
+4437,closed_loop
+4438,closed_loop
+4439,closed_loop
+4440,DAC
+4441,closed_loop
+4442,IAC
+4443,DAC
+4444,DAC
+4445,DAC
+4446,closed_loop
+4447,closed_loop
+4448,closed_loop
+4449,seawater cooling
+4450,closed_loop
+4451,closed_loop
+4452,closed_loop
+4453,IAC
+4454,closed_loop
+4455,closed_loop
+4456,DAC
+4457,closed_loop
+4458,closed_loop
+4459,DAC
+4460,closed_loop
+4461,closed_loop
+4462,closed_loop
+4463,once through
+4464,closed_loop
+4465,DAC
+4466,IAC
+4467,once through
+4468,closed_loop
+4469,closed_loop
+4470,closed_loop
+4471,closed_loop
+4472,seawater cooling
+4473,closed_loop
+4474,closed_loop
+4475,IAC
+4476,closed_loop
+4477,DAC
+4478,DAC
+4479,closed_loop
+4480,once through
+4481,DAC
+4482,closed_loop
+4483,closed_loop
+4484,closed_loop
+4485,closed_loop
+4486,closed_loop
+4487,once through
+4488,closed_loop
+4489,IAC
+4490,once through
+4491,closed_loop
+4492,closed_loop
+4493,closed_loop
+4494,seawater cooling
+4495,once through
+4496,closed_loop
+4497,once through
+4498,DAC
+4499,closed_loop
+4500,closed_loop
+4501,closed_loop
+4502,seawater cooling
+4503,once through
+4504,closed_loop
+4505,closed_loop
+4506,closed_loop
+4507,IAC
+4508,DAC
+4509,closed_loop
+4510,closed_loop
+4511,IAC
+4512,closed_loop
+4513,IAC
+4514,closed_loop
+4515,closed_loop
+4516,closed_loop
+4517,closed_loop
+4518,closed_loop
+4519,once through
+4520,closed_loop
+4521,IAC
+4522,once through
+4523,closed_loop
+4524,closed_loop
+4525,closed_loop
+4526,once through
+4527,once through
+4528,closed_loop
+4529,closed_loop
+4530,DAC
+4531,closed_loop
+4532,closed_loop
+4533,seawater cooling
+4534,closed_loop
+4535,closed_loop
+4536,IAC
+4537,closed_loop
+4538,once through
+4539,closed_loop
+4540,closed_loop
+4541,closed_loop
+4542,closed_loop
+4543,once through
+4544,closed_loop
+4545,once through
+4546,seawater cooling
+4547,DAC
+4548,closed_loop
+4549,closed_loop
+4550,closed_loop
+4551,once through
+4552,closed_loop
+4553,closed_loop
+4554,DAC
+4555,closed_loop
+4556,closed_loop
+4557,seawater cooling
+4558,DAC
+4559,once through
+4560,closed_loop
+4561,closed_loop
+4562,closed_loop
+4563,closed_loop
+4564,once through
+4565,DAC
+4566,closed_loop
+4567,once through
+4568,closed_loop
+4569,once through
+4570,closed_loop
+4571,closed_loop
+4572,closed_loop
+4573,closed_loop
+4574,once through
+4575,DAC
+4576,seawater cooling
+4577,once through
+4578,closed_loop
+4579,closed_loop
+4580,IAC
+4581,DAC
+4582,once through
+4583,closed_loop
+4584,once through
+4585,closed_loop
+4586,IAC
+4587,closed_loop
+4588,seawater cooling
+4589,closed_loop
+4590,closed_loop
+4591,once through
+4592,DAC
+4593,closed_loop
+4594,seawater cooling
+4595,closed_loop
+4596,closed_loop
+4597,closed_loop
+4598,closed_loop
+4599,closed_loop
+4600,closed_loop
+4601,seawater cooling
+4602,closed_loop
+4603,closed_loop
+4604,closed_loop
+4605,once through
+4606,IAC
+4607,IAC
+4608,closed_loop
+4609,seawater cooling
+4610,IAC
+4611,closed_loop
+4612,DAC
+4613,once through
+4614,DAC
+4615,closed_loop
+4616,once through
+4617,once through
+4618,DAC
+4619,once through
+4620,closed_loop
+4621,seawater cooling
+4622,closed_loop
+4623,closed_loop
+4624,DAC
+4625,DAC
+4626,closed_loop
+4627,closed_loop
+4628,once through
+4629,closed_loop
+4630,closed_loop
+4631,closed_loop
+4632,DAC
+4633,closed_loop
+4634,once through
+4635,IAC
+4636,closed_loop
+4637,closed_loop
+4638,closed_loop
+4639,closed_loop
+4640,closed_loop
+4641,seawater cooling
+4642,DAC
+4643,once through
+4644,closed_loop
+4645,DAC
+4646,closed_loop
+4647,closed_loop
+4648,closed_loop
+4649,closed_loop
+4650,DAC
+4651,DAC
+4652,seawater cooling
+4653,closed_loop
+4654,closed_loop
+4655,DAC
+4656,closed_loop
+4657,once through
+4658,closed_loop
+4659,closed_loop
+4660,closed_loop
+4661,once through
+4662,closed_loop
+4663,closed_loop
+4664,closed_loop
+4665,closed_loop
+4666,seawater cooling
+4667,closed_loop
+4668,once through
+4669,closed_loop
+4670,closed_loop
+4671,closed_loop
+4672,once through
+4673,closed_loop
+4674,closed_loop
+4675,closed_loop
+4676,DAC
+4677,closed_loop
+4678,closed_loop
+4679,closed_loop
+4680,closed_loop
+4681,once through
+4682,closed_loop
+4683,IAC
+4684,seawater cooling
+4685,once through
+4686,seawater cooling
+4687,DAC
+4688,closed_loop
+4689,closed_loop
+4690,seawater cooling
+4691,closed_loop
+4692,seawater cooling
+4693,closed_loop
+4694,IAC
+4695,DAC
+4696,DAC
+4697,seawater cooling
+4698,closed_loop
+4699,closed_loop
+4700,seawater cooling
+4701,closed_loop
+4702,DAC
+4703,closed_loop
+4704,DAC
+4705,once through
+4706,DAC
+4707,once through
+4708,seawater cooling
+4709,closed_loop
+4710,closed_loop
+4711,closed_loop
+4712,closed_loop
+4713,closed_loop
+4714,closed_loop
+4715,closed_loop
+4716,closed_loop
+4717,closed_loop
+4718,closed_loop
+4719,closed_loop
+4720,DAC
+4721,closed_loop
+4722,once through
+4723,seawater cooling
+4724,once through
+4725,seawater cooling
+4726,closed_loop
+4727,once through
+4728,closed_loop
+4729,IAC
+4730,DAC
+4731,closed_loop
+4732,closed_loop
+4733,closed_loop
+4734,closed_loop
+4735,closed_loop
+4736,DAC
+4737,closed_loop
+4738,closed_loop
+4739,DAC
+4740,closed_loop
+4741,closed_loop
+4742,closed_loop
+4743,closed_loop
+4744,closed_loop
+4745,closed_loop
+4746,closed_loop
+4747,once through
+4748,IAC
+4749,closed_loop
+4750,closed_loop
+4751,closed_loop
+4752,closed_loop
+4753,closed_loop
+4754,once through
+4755,once through
+4756,closed_loop
+4757,closed_loop
+4758,closed_loop
+4759,closed_loop
+4760,closed_loop
+4761,closed_loop
+4762,closed_loop
+4763,seawater cooling
+4764,closed_loop
+4765,closed_loop
+4766,once through
+4767,closed_loop
+4768,once through
+4769,once through
+4770,DAC
+4771,closed_loop
+4772,DAC
+4773,closed_loop
+4774,seawater cooling
+4775,closed_loop
+4776,once through
+4777,closed_loop
+4778,closed_loop
+4779,closed_loop
+4780,once through
+4781,closed_loop
+4782,closed_loop
+4783,seawater cooling
+4784,closed_loop
+4785,DAC
+4786,once through
+4787,closed_loop
+4788,closed_loop
+4789,closed_loop
+4790,closed_loop
+4791,closed_loop
+4792,once through
+4793,seawater cooling
+4794,closed_loop
+4795,DAC
+4796,closed_loop
+4797,once through
+4798,closed_loop
+4799,IAC
+4800,closed_loop
+4801,closed_loop
+4802,closed_loop
+4803,closed_loop
+4804,closed_loop
+4805,closed_loop
+4806,closed_loop
+4807,closed_loop
+4808,closed_loop
+4809,closed_loop
+4810,DAC
+4811,once through
+4812,closed_loop
+4813,closed_loop
+4814,closed_loop
+4815,closed_loop
+4816,closed_loop
+4817,closed_loop
+4818,closed_loop
+4819,once through
+4820,closed_loop
+4821,closed_loop
+4822,closed_loop
+4823,closed_loop
+4824,closed_loop
+4825,closed_loop
+4826,closed_loop
+4827,seawater cooling
+4828,once through
+4829,DAC
+4830,closed_loop
+4831,IAC
+4832,closed_loop
+4833,DAC
+4834,seawater cooling
+4835,IAC
+4836,closed_loop
+4837,closed_loop
+4838,closed_loop
+4839,closed_loop
+4840,closed_loop
+4841,closed_loop
+4842,closed_loop
+4843,closed_loop
+4844,closed_loop
+4845,DAC
+4846,closed_loop
+4847,DAC
+4848,closed_loop
+4849,closed_loop
+4850,closed_loop
+4851,DAC
+4852,IAC
+4853,closed_loop
+4854,closed_loop
+4855,closed_loop
+4856,closed_loop
+4857,closed_loop
+4858,closed_loop
+4859,closed_loop
+4860,closed_loop
+4861,closed_loop
+4862,closed_loop
+4863,closed_loop
+4864,closed_loop
+4865,closed_loop
+4866,closed_loop
+4867,once through
+4868,IAC
+4869,IAC
+4870,closed_loop
+4871,closed_loop
+4872,DAC
+4873,closed_loop
+4874,IAC
+4875,once through
+4876,closed_loop
+4877,DAC
+4878,seawater cooling
+4879,closed_loop
+4880,seawater cooling
+4881,once through
+4882,closed_loop
+4883,closed_loop
+4884,closed_loop
+4885,closed_loop
+4886,closed_loop
+4887,DAC
+4888,DAC
+4889,seawater cooling
+4890,closed_loop
+4891,closed_loop
+4892,DAC
+4893,seawater cooling
+4894,closed_loop
+4895,closed_loop
+4896,seawater cooling
+4897,DAC
+4898,DAC
+4899,DAC
+4900,closed_loop
+4901,closed_loop
+4902,once through
+4903,once through
+4904,closed_loop
+4905,closed_loop
+4906,closed_loop
+4907,closed_loop
+4908,closed_loop
+4909,closed_loop
+4910,closed_loop
+4911,closed_loop
+4912,once through
+4913,IAC
+4914,seawater cooling
+4915,closed_loop
+4916,DAC
+4917,DAC
+4918,DAC
+4919,closed_loop
+4920,closed_loop
+4921,DAC
+4922,closed_loop
+4923,closed_loop
+4924,closed_loop
+4925,IAC
+4926,seawater cooling
+4927,closed_loop
+4928,closed_loop
+4929,closed_loop
+4930,closed_loop
+4931,once through
+4932,seawater cooling
+4933,closed_loop
+4934,once through
+4935,closed_loop
+4936,IAC
+4937,closed_loop
+4938,closed_loop
+4939,seawater cooling
+4940,DAC
+4941,closed_loop
+4942,once through
+4943,closed_loop
+4944,closed_loop
+4945,closed_loop
+4946,closed_loop
+4947,closed_loop
+4948,closed_loop
+4949,seawater cooling
+4950,closed_loop
+4951,seawater cooling
+4952,DAC
+4953,closed_loop
+4954,DAC
+4955,DAC
+4956,closed_loop
+4957,closed_loop
+4958,DAC
+4959,seawater cooling
+4960,DAC
+4961,seawater cooling
+4962,closed_loop
+4963,closed_loop
+4964,closed_loop
+4965,closed_loop
+4966,once through
+4967,closed_loop
+4968,DAC
+4969,closed_loop
+4970,closed_loop
+4971,closed_loop
+4972,closed_loop
+4973,closed_loop
+4974,closed_loop
+4975,closed_loop
+4976,IAC
+4977,closed_loop
+4978,closed_loop
+4979,closed_loop
+4980,closed_loop
+4981,closed_loop
+4982,DAC
+4983,closed_loop
+4984,closed_loop
+4985,closed_loop
+4986,closed_loop
+4987,closed_loop
+4988,seawater cooling
+4989,IAC
+4990,IAC
+4991,once through
+4992,closed_loop
+4993,closed_loop
+4994,closed_loop
+4995,closed_loop
+4996,closed_loop
+4997,seawater cooling
+4998,seawater cooling
+4999,DAC
+5000,DAC
+5001,closed_loop
+5002,closed_loop
+5003,DAC
+5004,once through
+5005,closed_loop
+5006,closed_loop
+5007,once through
+5008,once through
+5009,closed_loop
+5010,closed_loop
+5011,closed_loop
+5012,DAC
+5013,once through
+5014,seawater cooling
+5015,closed_loop
+5016,closed_loop
+5017,once through
+5018,seawater cooling
+5019,seawater cooling
+5020,closed_loop
+5021,closed_loop
+5022,DAC
+5023,DAC
+5024,closed_loop
+5025,DAC
+5026,closed_loop
+5027,seawater cooling
+5028,closed_loop
+5029,closed_loop
+5030,closed_loop
+5031,closed_loop
+5032,closed_loop
+5033,closed_loop
+5034,once through
+5035,IAC
+5036,DAC
+5037,closed_loop
+5038,seawater cooling
+5039,closed_loop
+5040,closed_loop
+5041,closed_loop
+5042,seawater cooling
+5043,closed_loop
+5044,closed_loop
+5045,closed_loop
+5046,closed_loop
+5047,closed_loop
+5048,closed_loop
+5049,closed_loop
+5050,closed_loop
+5051,DAC
+5052,closed_loop
+5053,DAC
+5054,closed_loop
+5055,IAC
+5056,closed_loop
+5057,closed_loop
+5058,closed_loop
+5059,closed_loop
+5060,closed_loop
+5061,closed_loop
+5062,DAC
+5063,IAC
+5064,closed_loop
+5065,DAC
+5066,DAC
+5067,once through
+5068,closed_loop
+5069,closed_loop
+5070,closed_loop
+5071,closed_loop
+5072,closed_loop
+5073,closed_loop
+5074,closed_loop
+5075,seawater cooling
+5076,closed_loop
+5077,DAC
+5078,closed_loop
+5079,closed_loop
+5080,IAC
+5081,closed_loop
+5082,once through
+5083,closed_loop
+5084,closed_loop
+5085,closed_loop
+5086,seawater cooling
+5087,seawater cooling
+5088,closed_loop
+5089,closed_loop
+5090,IAC
+5091,seawater cooling
+5092,seawater cooling
+5093,once through
+5094,DAC
+5095,IAC
+5096,closed_loop
+5097,closed_loop
+5098,closed_loop
+5099,DAC
+5100,DAC
+5101,closed_loop
+5102,closed_loop
+5103,seawater cooling
+5104,seawater cooling
+5105,closed_loop
+5106,once through
+5107,closed_loop
+5108,closed_loop
+5109,IAC
+5110,closed_loop
+5111,closed_loop
+5112,DAC
+5113,DAC
+5114,closed_loop
+5115,closed_loop
+5116,once through
+5117,once through
+5118,closed_loop
+5119,closed_loop
+5120,closed_loop
+5121,closed_loop
+5122,closed_loop
+5123,closed_loop
+5124,seawater cooling
+5125,once through
+5126,closed_loop
+5127,once through
+5128,seawater cooling
+5129,DAC
+5130,closed_loop
+5131,IAC
+5132,closed_loop
+5133,closed_loop
+5134,closed_loop
+5135,once through
+5136,seawater cooling
+5137,closed_loop
+5138,once through
+5139,closed_loop
+5140,once through
+5141,closed_loop
+5142,closed_loop
+5143,closed_loop
+5144,seawater cooling
+5145,DAC
+5146,closed_loop
+5147,closed_loop
+5148,closed_loop
+5149,closed_loop
+5150,closed_loop
+5151,DAC
+5152,closed_loop
+5153,closed_loop
+5154,closed_loop
+5155,DAC
+5156,closed_loop
+5157,closed_loop
+5158,closed_loop
+5159,closed_loop
+5160,closed_loop
+5161,closed_loop
+5162,once through
+5163,closed_loop
+5164,seawater cooling
+5165,DAC
+5166,closed_loop
+5167,closed_loop
+5168,closed_loop
+5169,closed_loop
+5170,DAC
+5171,seawater cooling
+5172,seawater cooling
+5173,once through
+5174,seawater cooling
+5175,DAC
+5176,DAC
+5177,closed_loop
+5178,closed_loop
+5179,once through
+5180,closed_loop
+5181,once through
+5182,closed_loop
+5183,closed_loop
+5184,closed_loop
+5185,seawater cooling
+5186,seawater cooling
+5187,closed_loop
+5188,closed_loop
+5189,DAC
+5190,closed_loop
+5191,closed_loop
+5192,seawater cooling
+5193,DAC
+5194,DAC
+5195,closed_loop
+5196,DAC
+5197,DAC
+5198,closed_loop
+5199,closed_loop
+5200,closed_loop
+5201,closed_loop
+5202,once through
+5203,closed_loop
+5204,DAC
+5205,closed_loop
+5206,IAC
+5207,once through
+5208,once through
+5209,closed_loop
+5210,closed_loop
+5211,seawater cooling
+5212,IAC
+5213,DAC
+5214,once through
+5215,closed_loop
+5216,closed_loop
+5217,DAC
+5218,closed_loop
+5219,closed_loop
+5220,closed_loop
+5221,closed_loop
+5222,closed_loop
+5223,IAC
+5224,closed_loop
+5225,IAC
+5226,closed_loop
+5227,DAC
+5228,DAC
+5229,DAC
+5230,closed_loop
+5231,closed_loop
+5232,closed_loop
+5233,closed_loop
+5234,closed_loop
+5235,closed_loop
+5236,closed_loop
+5237,closed_loop
+5238,DAC
+5239,closed_loop
+5240,IAC
+5241,closed_loop
+5242,closed_loop
+5243,closed_loop
+5244,closed_loop
+5245,closed_loop
+5246,closed_loop
+5247,closed_loop
+5248,closed_loop
+5249,closed_loop
+5250,IAC
+5251,closed_loop
+5252,closed_loop
+5253,closed_loop
+5254,once through
+5255,closed_loop
+5256,closed_loop
+5257,DAC
+5258,closed_loop
+5259,seawater cooling
+5260,closed_loop
+5261,closed_loop
+5262,closed_loop
+5263,closed_loop
+5264,closed_loop
+5265,closed_loop
+5266,IAC
+5267,once through
+5268,once through
+5269,once through
+5270,closed_loop
+5271,closed_loop
+5272,closed_loop
+5273,closed_loop
+5274,closed_loop
+5275,once through
+5276,closed_loop
+5277,closed_loop
+5278,closed_loop
+5279,seawater cooling
+5280,closed_loop
+5281,closed_loop
+5282,once through
+5283,IAC
+5284,closed_loop
+5285,closed_loop
+5286,closed_loop
+5287,closed_loop
+5288,closed_loop
+5289,closed_loop
+5290,closed_loop
+5291,once through
+5292,once through
+5293,closed_loop
+5294,closed_loop
+5295,closed_loop
+5296,DAC
+5297,IAC
+5298,IAC
+5299,once through
+5300,DAC
+5301,closed_loop
+5302,once through
+5303,closed_loop
+5304,once through
+5305,closed_loop
+5306,once through
+5307,closed_loop
+5308,closed_loop
+5309,once through
+5310,DAC
+5311,closed_loop
+5312,closed_loop
+5313,closed_loop
+5314,closed_loop
+5315,once through
+5316,closed_loop
+5317,closed_loop
+5318,closed_loop
+5319,once through
+5320,once through
+5321,DAC
+5322,closed_loop
+5323,closed_loop
+5324,once through
+5325,once through
+5326,closed_loop
+5327,closed_loop
+5328,closed_loop
+5329,once through
+5330,seawater cooling
+5331,once through
+5332,DAC
+5333,once through
+5334,DAC
+5335,DAC
+5336,closed_loop
+5337,seawater cooling
+5338,closed_loop
+5339,DAC
+5340,once through
+5341,once through
+5342,closed_loop
+5343,once through
+5344,IAC
+5345,closed_loop
+5346,closed_loop
+5347,closed_loop
+5348,closed_loop
+5349,closed_loop
+5350,IAC
+5351,closed_loop
+5352,DAC
+5353,closed_loop
+5354,closed_loop
+5355,once through
+5356,DAC
+5357,closed_loop
+5358,once through
+5359,closed_loop
+5360,closed_loop
+5361,once through
+5362,closed_loop
+5363,closed_loop
+5364,once through
+5365,closed_loop
+5366,IAC
+5367,closed_loop
+5368,closed_loop
+5369,closed_loop
+5370,once through
+5371,closed_loop
+5372,closed_loop
+5373,once through
+5374,closed_loop
+5375,IAC
+5376,closed_loop
+5377,closed_loop
+5378,closed_loop
+5379,DAC
+5380,DAC
+5381,closed_loop
+5382,closed_loop
+5383,closed_loop
+5384,closed_loop
+5385,DAC
+5386,once through
+5387,closed_loop
+5388,closed_loop
+5389,closed_loop
+5390,once through
+5391,closed_loop
+5392,once through
+5393,closed_loop
+5394,closed_loop
+5395,DAC
+5396,closed_loop
+5397,IAC
+5398,closed_loop
+5399,closed_loop
+5400,closed_loop
+5401,closed_loop
+5402,closed_loop
+5403,closed_loop
+5404,closed_loop
+5405,once through
+5406,seawater cooling
+5407,closed_loop
+5408,closed_loop
+5409,closed_loop
+5410,closed_loop
+5411,once through
+5412,seawater cooling
+5413,closed_loop
+5414,seawater cooling
+5415,closed_loop
+5416,closed_loop
+5417,once through
+5418,DAC
+5419,closed_loop
+5420,seawater cooling
+5421,closed_loop
+5422,closed_loop
+5423,once through
+5424,DAC
+5425,closed_loop
+5426,closed_loop
+5427,closed_loop
+5428,once through
+5429,closed_loop
+5430,IAC
+5431,closed_loop
+5432,IAC
+5433,closed_loop
+5434,DAC
+5435,DAC
+5436,closed_loop
+5437,DAC
+5438,DAC
+5439,closed_loop
+5440,closed_loop
+5441,closed_loop
+5442,closed_loop

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "Code and data for: Carbon capture energy shifts burdens across systems and erodes ecological water in China's coal bases"
+type: software
+license: CC-BY-4.0
+repository-code: "https://github.com/yun-long-zhang/capture_energy_water_study"
+date-released: 2026-12-28
+authors:
+  - given-names: Yun-Long
+    family-names: Zhang
+  - given-names: Jia-Ning
+    family-names: Kang
+  - given-names: Song
+    family-names: Peng
+  - given-names: Xiaoming
+    family-names: Kan
+  - given-names: Yi-Zhuo
+    family-names: Ji
+  - given-names: Lan-Cui
+    family-names: Liu
+  - given-names: Yi-Ming
+    family-names: Wei
